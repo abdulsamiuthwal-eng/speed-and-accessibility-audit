@@ -1,0 +1,8 @@
+node_modules/
+.cache/
+.tmp/
+*.log
+.DS_Store
+Thumbs.db
+reports/**/raw/
+*.local.json
