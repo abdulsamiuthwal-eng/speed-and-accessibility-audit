@@ -1,0 +1,19 @@
+{
+  "name": "nexlevr-speed-and-accessibility-audit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Quest 2 (NexLevr Advanced Track): Automated Lighthouse speed and accessibility audit harness for nexlevr.app with before-and-after verification.",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "audit:headers": "node scripts/inspect-headers.mjs",
+    "audit:desktop": "node scripts/run-lighthouse.mjs --preset=desktop",
+    "audit:mobile": "node scripts/run-lighthouse.mjs --preset=mobile",
+    "audit:all": "npm run audit:headers && npm run audit:desktop && npm run audit:mobile && npm run audit:summary",
+    "audit:summary": "node scripts/summarize-report.mjs"
+  },
+  "author": "Abdul Sami <abdulsamiuthwal@gmail.com>",
+  "license": "MIT"
+}
