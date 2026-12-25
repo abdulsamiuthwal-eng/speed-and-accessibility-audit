@@ -1,0 +1,34 @@
+# Before & After Score Tracker — `nexlevr.app`
+
+> **Status:** Day 1 **Before** baseline captured from live `https://www.nexlevr.app/` using Lighthouse `13.9.1`. **After** column remains pending until fixes are implemented and re-measured.
+
+## Category Scores (0–100)
+
+| Preset | Category | Before (Day 1 Live) | After (Pending Fixes) | Delta |
+| --- | --- | ---: | ---: | ---: |
+| Desktop | Performance | **74** | TBD | TBD |
+| Desktop | Accessibility | **100** | TBD | TBD |
+| Desktop | Best Practices | **100** | TBD | TBD |
+| Desktop | SEO | **100** | TBD | TBD |
+| Mobile | Performance | **68** | TBD | TBD |
+| Mobile | Accessibility | **100** | TBD | TBD |
+| Mobile | Best Practices | **100** | TBD | TBD |
+| Mobile | SEO | **100** | TBD | TBD |
+
+## Core Web Vitals & Diagnostics
+
+| Preset | Metric | Before (Day 1 Live) | After (Pending Fixes) | Target |
+| --- | --- | ---: | ---: | --- |
+| Desktop | FCP | 0.3 s | TBD | <= 1.8 s |
+| Desktop | LCP | 0.7 s | TBD | <= 2.5 s |
+| Desktop | TBT | **510 ms** | TBD | <= 200 ms |
+| Desktop | CLS | 0 | TBD | <= 0.1 |
+| Desktop | Speed Index | **2.1 s** | TBD | <= 1.3 s |
+| Desktop | Total Payload | **5,175 KiB** | TBD | < 1,600 KiB |
+| Mobile | FCP | 1.3 s | TBD | <= 1.8 s |
+| Mobile | LCP | 1.3 s | TBD | <= 2.5 s |
+| Mobile | TBT | **2,180 ms** | TBD | <= 200 ms |
+| Mobile | CLS | 0 | TBD | <= 0.1 |
+| Mobile | Speed Index | **4.8 s** | TBD | <= 3.4 s |
+| Mobile | Total Payload | **5,395 KiB** | TBD | < 1,600 KiB |
+| Mobile | JS Bootup Time | **1.9 s** | TBD | < 1.0 s |
