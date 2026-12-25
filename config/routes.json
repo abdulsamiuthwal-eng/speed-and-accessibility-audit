@@ -1,0 +1,13 @@
+{
+  "entryUrl": "https://nexlevr.app",
+  "canonicalUrl": "https://www.nexlevr.app/",
+  "reportDir": "reports/day-01",
+  "targets": [
+    {
+      "id": "home",
+      "label": "Homepage",
+      "url": "https://www.nexlevr.app/",
+      "day": 1
+    }
+  ]
+}
