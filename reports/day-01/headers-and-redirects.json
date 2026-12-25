@@ -1,0 +1,90 @@
+{
+  "generatedAt": "2026-12-25T11:21:40.811Z",
+  "entryUrl": "https://nexlevr.app",
+  "canonicalUrl": "https://www.nexlevr.app/",
+  "result": {
+    "startUrl": "https://nexlevr.app",
+    "finalUrl": "https://www.nexlevr.app/",
+    "redirectCount": 1,
+    "hops": [
+      {
+        "hop": 1,
+        "url": "https://nexlevr.app",
+        "status": 308,
+        "statusText": "Permanent Redirect",
+        "ttfbMs": 621,
+        "htmlBytes": 0,
+        "location": "https://www.nexlevr.app/",
+        "headers": {
+          "cache-control": "public, max-age=0, must-revalidate",
+          "content-type": "text/plain",
+          "date": "Fri, 25 Dec 2026 11:21:42 GMT",
+          "location": "https://www.nexlevr.app/",
+          "refresh": "0;url=https://www.nexlevr.app/",
+          "server": "Vercel",
+          "strict-transport-security": "max-age=63072000",
+          "transfer-encoding": "chunked",
+          "x-vercel-id": "sin1::xhvjn-1798197702128-9c7784f1d1fe"
+        }
+      },
+      {
+        "hop": 2,
+        "url": "https://www.nexlevr.app/",
+        "status": 200,
+        "statusText": "OK",
+        "ttfbMs": 465,
+        "htmlBytes": 103975,
+        "location": null,
+        "headers": {
+          "access-control-allow-origin": "*",
+          "age": "539565",
+          "cache-control": "public, max-age=0, must-revalidate",
+          "content-disposition": "inline",
+          "content-encoding": "br",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Fri, 25 Dec 2026 11:21:42 GMT",
+          "etag": "W/\"5de6c0191f11649053bbd46e84ae4572\"",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "server": "Vercel",
+          "strict-transport-security": "max-age=63072000",
+          "transfer-encoding": "chunked",
+          "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-matched-path": "/",
+          "x-nextjs-prerender": "1",
+          "x-nextjs-stale-time": "300",
+          "x-vercel-cache": "HIT",
+          "x-vercel-id": "sin1::rbxv5-1798197702591-f7ba589240b6"
+        }
+      }
+    ],
+    "securityHeaderAudit": {
+      "strict-transport-security": {
+        "present": true,
+        "value": "max-age=63072000"
+      },
+      "x-content-type-options": {
+        "present": true,
+        "value": "nosniff"
+      },
+      "x-frame-options": {
+        "present": true,
+        "value": "DENY"
+      },
+      "referrer-policy": {
+        "present": true,
+        "value": "strict-origin-when-cross-origin"
+      },
+      "permissions-policy": {
+        "present": true,
+        "value": "camera=(), microphone=(), geolocation=()"
+      },
+      "content-security-policy": {
+        "present": false,
+        "value": null
+      }
+    }
+  }
+}
