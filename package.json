@@ -12,7 +12,11 @@
     "audit:desktop": "node scripts/run-lighthouse.mjs --preset=desktop",
     "audit:mobile": "node scripts/run-lighthouse.mjs --preset=mobile",
     "audit:all": "npm run audit:headers && npm run audit:desktop && npm run audit:mobile && npm run audit:summary",
-    "audit:summary": "node scripts/summarize-report.mjs"
+    "audit:summary": "node scripts/summarize-report.mjs",
+    "analyze:payload": "node scripts/analyze-payload.mjs",
+    "analyze:mainthread": "node scripts/analyze-mainthread.mjs",
+    "analyze:js": "node scripts/analyze-js-and-critical-path.mjs",
+    "analyze:day2": "npm run analyze:payload && npm run analyze:mainthread && npm run analyze:js && node scripts/generate-day02-summary.mjs"
   },
   "author": "Abdul Sami <abdulsamiuthwal@gmail.com>",
   "license": "MIT"
