@@ -1,0 +1,368 @@
+{
+  "generatedAt": "2026-12-26T07:04:13.303Z",
+  "sourceDir": "reports/day-01",
+  "results": [
+    {
+      "formFactor": "desktop",
+      "finalUrl": "https://www.nexlevr.app/",
+      "totalRequests": 56,
+      "totalBytes": 5299702,
+      "totalKiB": 5175.5,
+      "thirdParty": {
+        "requestCount": 0,
+        "transferBytes": 0,
+        "transferKiB": 0,
+        "sharePercent": 0
+      },
+      "byType": [
+        {
+          "resourceType": "media",
+          "label": "Media",
+          "requestCount": 1,
+          "transferBytes": 4089244,
+          "transferKiB": 3993.4,
+          "sharePercent": 77.2
+        },
+        {
+          "resourceType": "script",
+          "label": "Script",
+          "requestCount": 18,
+          "transferBytes": 569588,
+          "transferKiB": 556.2,
+          "sharePercent": 10.7
+        },
+        {
+          "resourceType": "other",
+          "label": "Other",
+          "requestCount": 18,
+          "transferBytes": 247720,
+          "transferKiB": 241.9,
+          "sharePercent": 4.7
+        },
+        {
+          "resourceType": "font",
+          "label": "Font",
+          "requestCount": 8,
+          "transferBytes": 199462,
+          "transferKiB": 194.8,
+          "sharePercent": 3.8
+        },
+        {
+          "resourceType": "image",
+          "label": "Image",
+          "requestCount": 5,
+          "transferBytes": 147963,
+          "transferKiB": 144.5,
+          "sharePercent": 2.8
+        },
+        {
+          "resourceType": "stylesheet",
+          "label": "Stylesheet",
+          "requestCount": 5,
+          "transferBytes": 29248,
+          "transferKiB": 28.6,
+          "sharePercent": 0.6
+        },
+        {
+          "resourceType": "document",
+          "label": "Document",
+          "requestCount": 1,
+          "transferBytes": 16477,
+          "transferKiB": 16.1,
+          "sharePercent": 0.3
+        }
+      ],
+      "largestAssets": [
+        {
+          "url": "https://www.nexlevr.app/hero-film-v2.mp4",
+          "totalBytes": 4089244,
+          "totalKiB": 3993.4,
+          "sharePercent": 77.2
+        },
+        {
+          "url": "https://www.nexlevr.app/symbol-512.png",
+          "totalBytes": 219771,
+          "totalKiB": 214.6,
+          "sharePercent": 4.1
+        },
+        {
+          "url": "https://www.nexlevr.app/hero-film-v2-poster.jpg",
+          "totalBytes": 83567,
+          "totalKiB": 81.6,
+          "sharePercent": 1.6
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/00ejc8m43vbi0.js",
+          "totalBytes": 72530,
+          "totalKiB": 70.8,
+          "sharePercent": 1.4
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/2-44cqt2givgd.js",
+          "totalBytes": 63938,
+          "totalKiB": 62.4,
+          "sharePercent": 1.2
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/3ksjoo0btt00u.js",
+          "totalBytes": 63810,
+          "totalKiB": 62.3,
+          "sharePercent": 1.2
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/2750zf1vlqo7a.js",
+          "totalBytes": 63786,
+          "totalKiB": 62.3,
+          "sharePercent": 1.2
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/37__ggdvp2c_k.js",
+          "totalBytes": 63698,
+          "totalKiB": 62.2,
+          "sharePercent": 1.2
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/2liu7zbhbyel7.js",
+          "totalBytes": 63641,
+          "totalKiB": 62.1,
+          "sharePercent": 1.2
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/13prng-kgmmo6.js",
+          "totalBytes": 58190,
+          "totalKiB": 56.8,
+          "sharePercent": 1.1
+        }
+      ],
+      "imageOpportunities": [
+        {
+          "url": "https://www.nexlevr.app/hero-film-v2-poster.jpg",
+          "totalBytes": 83317,
+          "totalKiB": 81.4,
+          "wastedBytes": 46309,
+          "wastedKiB": 45.2,
+          "wastedPercent": 55.6,
+          "reasons": [
+            "This image file is larger than it needs to be (1920x1080) for its displayed dimensions (1280x720). Use responsive images to reduce the image download size."
+          ],
+          "selector": "section.home-hero > div.relative > div.relative > video.absolute",
+          "snippet": "<video src=\"/hero-film-v2.mp4\" poster=\"/hero-film-v2-poster.jpg\" autoplay=\"\" muted=\"\" loop=\"\" playsinline=\"\" preload=\"auto\" disablepictureinpicture=\"\" aria-label=\"The Unfair Advantage, a film by Nexlevr founder Janeesh P\" class=\"absolute inset-0 h-full w-full object-cover\">"
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/image?url=%2Fnexlevr-mark.png&w=828&q=75",
+          "totalBytes": 19422,
+          "totalKiB": 19,
+          "wastedBytes": 19294,
+          "wastedKiB": 18.8,
+          "wastedPercent": 99.3,
+          "reasons": [
+            "This image file is larger than it needs to be (809x597) for its displayed dimensions (66x48). Use responsive images to reduce the image download size."
+          ],
+          "selector": "header.fixed > div.mx-auto > a.hidden > img.h-11",
+          "snippet": "<img alt=\"Nexlevr\" loading=\"eager\" width=\"809\" height=\"597\" decoding=\"async\" data-nimg=\"1\" class=\"h-11 w-auto\" style=\"color:transparent\" srcset=\"/_next/image?url=%2Fnexlevr-mark.png&amp;w=828&amp;q=75 1x, /_next/image?url=%2Fne…\" src=\"https://www.nexlevr.app/_next/image?url=%2Fnexlevr-mark.png&amp;w=828&amp;q=75\">"
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/image?url=%2Fnexlevr_symbol_red_transparent.png&w=640&q=75",
+          "totalBytes": 16918,
+          "totalKiB": 16.5,
+          "wastedBytes": 13308,
+          "wastedKiB": 13,
+          "wastedPercent": 78.7,
+          "reasons": [
+            "This image file is larger than it needs to be (640x640) for its displayed dimensions (296x296). Use responsive images to reduce the image download size."
+          ],
+          "selector": "div.relative > div.footer-film-alpha > div.relative > img.footer-symbol",
+          "snippet": "<img alt=\"Nexlevr\" loading=\"eager\" width=\"1254\" height=\"1254\" decoding=\"async\" data-nimg=\"1\" class=\"footer-symbol relative h-[92%] w-auto\" style=\"color:transparent\" sizes=\"(min-width: 1024px) 420px, 260px\" srcset=\"/_next/image?url=%2Fnexlevr_symbol_red_transparent.png&amp;w=32&amp;q=75 32w, /_ne…\" src=\"https://www.nexlevr.app/_next/image?url=%2Fnexlevr_symbol_red_transparent.…\">"
+        }
+      ]
+    },
+    {
+      "formFactor": "mobile",
+      "finalUrl": "https://www.nexlevr.app/",
+      "totalRequests": 35,
+      "totalBytes": 5524603,
+      "totalKiB": 5395.1,
+      "thirdParty": {
+        "requestCount": 0,
+        "transferBytes": 0,
+        "transferKiB": 0,
+        "sharePercent": 0
+      },
+      "byType": [
+        {
+          "resourceType": "media",
+          "label": "Media",
+          "requestCount": 1,
+          "transferBytes": 4612716,
+          "transferKiB": 4504.6,
+          "sharePercent": 83.5
+        },
+        {
+          "resourceType": "script",
+          "label": "Script",
+          "requestCount": 11,
+          "transferBytes": 293029,
+          "transferKiB": 286.2,
+          "sharePercent": 5.3
+        },
+        {
+          "resourceType": "other",
+          "label": "Other",
+          "requestCount": 6,
+          "transferBytes": 228144,
+          "transferKiB": 222.8,
+          "sharePercent": 4.1
+        },
+        {
+          "resourceType": "font",
+          "label": "Font",
+          "requestCount": 8,
+          "transferBytes": 199466,
+          "transferKiB": 194.8,
+          "sharePercent": 3.6
+        },
+        {
+          "resourceType": "image",
+          "label": "Image",
+          "requestCount": 5,
+          "transferBytes": 147721,
+          "transferKiB": 144.3,
+          "sharePercent": 2.7
+        },
+        {
+          "resourceType": "stylesheet",
+          "label": "Stylesheet",
+          "requestCount": 3,
+          "transferBytes": 27050,
+          "transferKiB": 26.4,
+          "sharePercent": 0.5
+        },
+        {
+          "resourceType": "document",
+          "label": "Document",
+          "requestCount": 1,
+          "transferBytes": 16477,
+          "transferKiB": 16.1,
+          "sharePercent": 0.3
+        }
+      ],
+      "largestAssets": [
+        {
+          "url": "https://www.nexlevr.app/hero-film-v2.mp4",
+          "totalBytes": 4612716,
+          "totalKiB": 4504.6,
+          "sharePercent": 83.5
+        },
+        {
+          "url": "https://www.nexlevr.app/symbol-512.png",
+          "totalBytes": 219739,
+          "totalKiB": 214.6,
+          "sharePercent": 4
+        },
+        {
+          "url": "https://www.nexlevr.app/hero-film-v2-poster.jpg",
+          "totalBytes": 83600,
+          "totalKiB": 81.6,
+          "sharePercent": 1.5
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/00ejc8m43vbi0.js",
+          "totalBytes": 72498,
+          "totalKiB": 70.8,
+          "sharePercent": 1.3
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/37__ggdvp2c_k.js",
+          "totalBytes": 63850,
+          "totalKiB": 62.4,
+          "sharePercent": 1.2
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/3ksjoo0btt00u.js",
+          "totalBytes": 63808,
+          "totalKiB": 62.3,
+          "sharePercent": 1.2
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/10muk0s002m9w.js",
+          "totalBytes": 50335,
+          "totalKiB": 49.2,
+          "sharePercent": 0.9
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/media/ab57efd000576a30-s.p.3fofz6dws3mg0.woff2",
+          "totalBytes": 45171,
+          "totalKiB": 44.1,
+          "sharePercent": 0.8
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/media/Satoshi_Medium-s.p.1jgchyhj64537.woff2",
+          "totalBytes": 25873,
+          "totalKiB": 25.3,
+          "sharePercent": 0.5
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/media/Satoshi_Regular-s.p.0dvfn5g0xv8bu.woff2",
+          "totalBytes": 25823,
+          "totalKiB": 25.2,
+          "sharePercent": 0.5
+        }
+      ],
+      "imageOpportunities": [
+        {
+          "url": "https://www.nexlevr.app/hero-film-v2-poster.jpg",
+          "totalBytes": 83317,
+          "totalKiB": 81.4,
+          "wastedBytes": 73489,
+          "wastedKiB": 71.8,
+          "wastedPercent": 88.2,
+          "reasons": [
+            "This image file is larger than it needs to be (1920x1080) for its displayed dimensions (659x371). Use responsive images to reduce the image download size."
+          ],
+          "selector": "section.home-hero > div.relative > div.relative > video.absolute",
+          "snippet": "<video src=\"/hero-film-v2.mp4\" poster=\"/hero-film-v2-poster.jpg\" autoplay=\"\" muted=\"\" loop=\"\" playsinline=\"\" preload=\"auto\" disablepictureinpicture=\"\" aria-label=\"The Unfair Advantage, a film by Nexlevr founder Janeesh P\" class=\"absolute inset-0 h-full w-full object-cover\">"
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/image?url=%2Fnexlevr-mark.png&w=1920&q=75",
+          "totalBytes": 19422,
+          "totalKiB": 19,
+          "wastedBytes": 19160,
+          "wastedKiB": 18.7,
+          "wastedPercent": 98.7,
+          "reasons": [
+            "This image file is larger than it needs to be (809x597) for its displayed dimensions (94x69). Use responsive images to reduce the image download size."
+          ],
+          "selector": "header.fixed > div.mx-auto > a.pr-3 > img.h-9",
+          "snippet": "<img alt=\"Nexlevr\" loading=\"eager\" width=\"809\" height=\"597\" decoding=\"async\" data-nimg=\"1\" class=\"h-9 w-auto\" style=\"color:transparent\" srcset=\"/_next/image?url=%2Fnexlevr-mark.png&amp;w=828&amp;q=75 1x, /_next/image?url=%2Fne…\" src=\"/_next/image?url=%2Fnexlevr-mark.png&amp;w=1920&amp;q=75\">"
+        },
+        {
+          "url": "https://www.nexlevr.app/menu-icon.png?v=2",
+          "totalBytes": 18093,
+          "totalKiB": 17.7,
+          "wastedBytes": 17609,
+          "wastedKiB": 17.2,
+          "wastedPercent": 97.3,
+          "reasons": [
+            "Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image’s download size",
+            "This image file is larger than it needs to be (168x168) for its displayed dimensions (54x54). Use responsive images to reduce the image download size."
+          ],
+          "selector": "header.fixed > div.mx-auto > button.group > img.size-7",
+          "snippet": "<img src=\"/menu-icon.png?v=2\" alt=\"\" aria-hidden=\"true\" width=\"28\" height=\"28\" class=\"size-7 transition-transform duration-500 group-hover:-rotate-12 group-acti…\">"
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/image?url=%2Fnexlevr_symbol_red_transparent.png&w=640&q=75",
+          "totalBytes": 16918,
+          "totalKiB": 16.5,
+          "wastedBytes": 13635,
+          "wastedKiB": 13.3,
+          "wastedPercent": 80.6,
+          "reasons": [
+            "This image file is larger than it needs to be (640x640) for its displayed dimensions (282x282). Use responsive images to reduce the image download size."
+          ],
+          "selector": "div.relative > div.footer-film-alpha > div.relative > img.footer-symbol",
+          "snippet": "<img alt=\"Nexlevr\" loading=\"eager\" width=\"1254\" height=\"1254\" decoding=\"async\" data-nimg=\"1\" class=\"footer-symbol relative h-[92%] w-auto\" style=\"color:transparent\" sizes=\"(min-width: 1024px) 420px, 260px\" srcset=\"/_next/image?url=%2Fnexlevr_symbol_red_transparent.png&amp;w=32&amp;q=75 32w, /_ne…\" src=\"https://www.nexlevr.app/_next/image?url=%2Fnexlevr_symbol_red_transparent.…\">"
+        }
+      ]
+    }
+  ]
+}
