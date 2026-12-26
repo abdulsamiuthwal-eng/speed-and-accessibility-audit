@@ -24,11 +24,17 @@ speed-and-accessibility-audit/
 ├── scripts/
 │   ├── inspect-headers.mjs          # Redirect chain & HTTP header auditor
 │   ├── run-lighthouse.mjs           # Automated Lighthouse CLI runner
-│   └── summarize-report.mjs         # Markdown summary & CWV extractor
+│   ├── summarize-report.mjs         # Markdown summary & CWV extractor
+│   ├── analyze-payload.mjs          # Resource payload & image waste analyzer
+│   ├── analyze-mainthread.mjs       # Main-thread, long-task & bootup analyzer
+│   ├── analyze-js-and-critical-path.mjs # Unused/legacy JS & render-blocking CSS
+│   └── generate-day02-summary.mjs   # Consolidated Day 2 CWV summary builder
 ├── reports/
-│   └── day-01/                      # Real Day 1 baseline outputs
+│   ├── day-01/                      # Real Day 1 baseline outputs
+│   └── day-02/                      # Real Day 2 deep-dive reports
 └── docs/
     ├── DAY-01-LOG.md                # Day 1 work log and next steps
+    ├── DAY-02-LOG.md                # Day 2 CWV deep-dive log and root causes
     ├── FINDINGS-BACKLOG.md          # Prioritized performance & a11y issues
     └── BEFORE-AFTER.md              # Before/after score comparison tracker
 ```
@@ -47,14 +53,17 @@ npm run audit:mobile
 
 # 3. Generate Markdown summary from saved JSON reports
 npm run audit:summary
+
+# 4. Run Day 2 deep-dive analyzers on baseline JSON reports
+npm run analyze:day2
 ```
 
 ## 10-Day Roadmap
 
 | Day | Focus | Status |
 | --- | --- | --- |
-| **Day 1** | Repo setup, audit harness, live redirect/header check, Lighthouse baseline | In Progress |
-| **Day 2** | Deep dive into Core Web Vitals (LCP, TBT, CLS, render-blocking assets) | Pending |
+| **Day 1** | Repo setup, audit harness, live redirect/header check, Lighthouse baseline | Done |
+| **Day 2** | Deep dive into Core Web Vitals (LCP, TBT, CLS, render-blocking assets) | Done |
 | **Day 3** | Full accessibility sweep (WCAG 2.1 AA, contrast, ARIA, keyboard nav) | Pending |
 | **Day 4** | Multi-route crawl & image/font/bundle payload audit | Pending |
 | **Day 5** | Create fixes branch + local reproducible harness matching top findings | Pending |
