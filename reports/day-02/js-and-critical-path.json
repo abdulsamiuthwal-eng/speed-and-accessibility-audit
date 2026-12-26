@@ -1,0 +1,316 @@
+{
+  "generatedAt": "2026-12-26T07:04:14.389Z",
+  "sourceDir": "reports/day-01",
+  "results": [
+    {
+      "formFactor": "desktop",
+      "finalUrl": "https://www.nexlevr.app/",
+      "unusedJsDisplay": "Est savings of 216 KiB",
+      "unusedJsTotalWastedKiB": 216.4,
+      "unusedJs": [
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/37__ggdvp2c_k.js",
+          "totalBytes": 63527,
+          "totalKiB": 62,
+          "wastedBytes": 63153,
+          "wastedKiB": 61.7,
+          "wastedPercent": 99.4
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/13prng-kgmmo6.js",
+          "totalBytes": 57990,
+          "totalKiB": 56.6,
+          "wastedBytes": 57949,
+          "wastedKiB": 56.6,
+          "wastedPercent": 99.9
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/2750zf1vlqo7a.js",
+          "totalBytes": 45479,
+          "totalKiB": 44.4,
+          "wastedBytes": 45211,
+          "wastedKiB": 44.2,
+          "wastedPercent": 99.4
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/3ksjoo0btt00u.js",
+          "totalBytes": 63614,
+          "totalKiB": 62.1,
+          "wastedBytes": 30123,
+          "wastedKiB": 29.4,
+          "wastedPercent": 47.4
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/00ejc8m43vbi0.js",
+          "totalBytes": 72355,
+          "totalKiB": 70.7,
+          "wastedBytes": 25141,
+          "wastedKiB": 24.6,
+          "wastedPercent": 34.7
+        }
+      ],
+      "legacyJsDisplay": "Est savings of 14 KiB",
+      "legacyJs": [
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/00ejc8m43vbi0.js",
+          "wastedBytes": 14095,
+          "wastedKiB": 13.8,
+          "signals": [
+            "Array.prototype.at",
+            "Array.prototype.flat",
+            "Array.prototype.flatMap",
+            "Object.fromEntries",
+            "Object.hasOwn",
+            "String.prototype.trimEnd",
+            "String.prototype.trimStart"
+          ]
+        }
+      ],
+      "renderBlocking": [
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/0oh7mf28gphro.css",
+          "totalBytes": 1484,
+          "totalKiB": 1.4,
+          "wastedMs": 0
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/26kf93um3sjzi.css",
+          "totalBytes": 24239,
+          "totalKiB": 23.7,
+          "wastedMs": 0
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/192j5u29p65m5.css",
+          "totalBytes": 1182,
+          "totalKiB": 1.2,
+          "wastedMs": 0
+        }
+      ],
+      "lcpBreakdown": [
+        {
+          "type": "table",
+          "headings": [
+            {
+              "key": "label",
+              "valueType": "text",
+              "label": "Subpart"
+            },
+            {
+              "key": "duration",
+              "valueType": "ms",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "subpart": "timeToFirstByte",
+              "label": "Time to first byte",
+              "duration": 536.024
+            },
+            {
+              "subpart": "resourceLoadDelay",
+              "label": "Resource load delay",
+              "duration": 35.521
+            },
+            {
+              "subpart": "resourceLoadDuration",
+              "label": "Resource load duration",
+              "duration": 440.689
+            },
+            {
+              "subpart": "elementRenderDelay",
+              "label": "Element render delay",
+              "duration": 1833.097
+            }
+          ]
+        },
+        {
+          "type": "node",
+          "lhId": "page-0-VIDEO",
+          "path": "1,HTML,1,BODY,1,DIV,1,DIV,2,MAIN,0,SECTION,1,DIV,1,DIV,0,VIDEO",
+          "selector": "section.home-hero > div.relative > div.relative > video.absolute",
+          "boundingRect": {
+            "top": 132,
+            "bottom": 852,
+            "left": 35,
+            "right": 1315,
+            "width": 1280,
+            "height": 720
+          },
+          "snippet": "<video src=\"/hero-film-v2.mp4\" poster=\"/hero-film-v2-poster.jpg\" autoplay=\"\" muted=\"\" loop=\"\" playsinline=\"\" preload=\"auto\" disablepictureinpicture=\"\" aria-label=\"The Unfair Advantage, a film by Nexlevr founder Janeesh P\" class=\"absolute inset-0 h-full w-full object-cover\">",
+          "nodeLabel": "The Unfair Advantage, a film by Nexlevr founder Janeesh P"
+        }
+      ],
+      "lcpDiscovery": [
+        {
+          "type": "checklist",
+          "items": {
+            "priorityHinted": {
+              "label": "fetchpriority=high should be applied",
+              "value": false
+            },
+            "requestDiscoverable": {
+              "label": "Request is discoverable in initial document",
+              "value": true
+            },
+            "eagerlyLoaded": {
+              "label": "LCP resources shouldn’t use loading=lazy",
+              "value": true
+            }
+          }
+        },
+        {
+          "type": "node",
+          "lhId": "page-0-VIDEO",
+          "path": "1,HTML,1,BODY,1,DIV,1,DIV,2,MAIN,0,SECTION,1,DIV,1,DIV,0,VIDEO",
+          "selector": "section.home-hero > div.relative > div.relative > video.absolute",
+          "boundingRect": {
+            "top": 132,
+            "bottom": 852,
+            "left": 35,
+            "right": 1315,
+            "width": 1280,
+            "height": 720
+          },
+          "snippet": "<video src=\"/hero-film-v2.mp4\" poster=\"/hero-film-v2-poster.jpg\" autoplay=\"\" muted=\"\" loop=\"\" playsinline=\"\" preload=\"auto\" disablepictureinpicture=\"\" aria-label=\"The Unfair Advantage, a film by Nexlevr founder Janeesh P\" class=\"absolute inset-0 h-full w-full object-cover\">",
+          "nodeLabel": "The Unfair Advantage, a film by Nexlevr founder Janeesh P"
+        }
+      ],
+      "networkTreeSummary": [
+        {
+          "type": "list-section",
+          "title": "network-tree"
+        },
+        {
+          "type": "list-section",
+          "title": "Preconnected origins"
+        },
+        {
+          "type": "list-section",
+          "title": "Preconnect candidates"
+        }
+      ]
+    },
+    {
+      "formFactor": "mobile",
+      "finalUrl": "https://www.nexlevr.app/",
+      "unusedJsDisplay": "Est savings of 72 KiB",
+      "unusedJsTotalWastedKiB": 72.1,
+      "unusedJs": [
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/3ksjoo0btt00u.js",
+          "totalBytes": 45034,
+          "totalKiB": 44,
+          "wastedBytes": 44769,
+          "wastedKiB": 43.7,
+          "wastedPercent": 99.4
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/37__ggdvp2c_k.js",
+          "totalBytes": 63527,
+          "totalKiB": 62,
+          "wastedBytes": 29046,
+          "wastedKiB": 28.4,
+          "wastedPercent": 45.7
+        }
+      ],
+      "legacyJsDisplay": "Est savings of 14 KiB",
+      "legacyJs": [
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/00ejc8m43vbi0.js",
+          "wastedBytes": 14089,
+          "wastedKiB": 13.8,
+          "signals": [
+            "Array.prototype.at",
+            "Array.prototype.flat",
+            "Array.prototype.flatMap",
+            "Object.fromEntries",
+            "Object.hasOwn",
+            "String.prototype.trimEnd",
+            "String.prototype.trimStart"
+          ]
+        }
+      ],
+      "renderBlocking": [
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/26kf93um3sjzi.css",
+          "totalBytes": 24250,
+          "totalKiB": 23.7,
+          "wastedMs": 0
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/192j5u29p65m5.css",
+          "totalBytes": 1187,
+          "totalKiB": 1.2,
+          "wastedMs": 150
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/0oh7mf28gphro.css",
+          "totalBytes": 1613,
+          "totalKiB": 1.6,
+          "wastedMs": 0
+        }
+      ],
+      "lcpBreakdown": [
+        {
+          "type": "table",
+          "headings": [
+            {
+              "key": "label",
+              "valueType": "text",
+              "label": "Subpart"
+            },
+            {
+              "key": "duration",
+              "valueType": "ms",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "subpart": "timeToFirstByte",
+              "label": "Time to first byte",
+              "duration": 521.661
+            },
+            {
+              "subpart": "elementRenderDelay",
+              "label": "Element render delay",
+              "duration": 1500.975
+            }
+          ]
+        },
+        {
+          "type": "node",
+          "lhId": "page-0-P",
+          "path": "1,HTML,1,BODY,1,DIV,1,DIV,2,MAIN,1,DIV,0,SECTION,1,DIV,2,DIV,1,P",
+          "selector": "section.home-statement > div.relative > div.mt-14 > p.text-[clamp(22px,2.3vw,32px)]",
+          "boundingRect": {
+            "top": 638,
+            "bottom": 838,
+            "left": 22,
+            "right": 390,
+            "width": 368,
+            "height": 200
+          },
+          "snippet": "<p class=\"text-[clamp(22px,2.3vw,32px)] leading-[1.38] font-medium tracking-[-0.015e…\">",
+          "nodeLabel": "We build intelligent products, automate complex operations, and engineer AI-pow…"
+        }
+      ],
+      "lcpDiscovery": [],
+      "networkTreeSummary": [
+        {
+          "type": "list-section",
+          "title": "network-tree"
+        },
+        {
+          "type": "list-section",
+          "title": "Preconnected origins"
+        },
+        {
+          "type": "list-section",
+          "title": "Preconnect candidates"
+        }
+      ]
+    }
+  ]
+}
