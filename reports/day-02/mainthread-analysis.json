@@ -1,0 +1,284 @@
+{
+  "generatedAt": "2026-12-26T07:04:13.844Z",
+  "sourceDir": "reports/day-01",
+  "results": [
+    {
+      "formFactor": "desktop",
+      "finalUrl": "https://www.nexlevr.app/",
+      "tbtDisplay": "510 ms",
+      "tbtScore": 28,
+      "maxPotentialFidDisplay": "560 ms",
+      "totalMainThreadMs": 1784,
+      "bootupDisplay": "0.5 s",
+      "longTaskCount": 1,
+      "workBreakdown": [
+        {
+          "group": "other",
+          "label": "Other",
+          "durationMs": 958,
+          "sharePercent": 53.7
+        },
+        {
+          "group": "scriptEvaluation",
+          "label": "Script Evaluation",
+          "durationMs": 521,
+          "sharePercent": 29.2
+        },
+        {
+          "group": "styleLayout",
+          "label": "Style & Layout",
+          "durationMs": 179,
+          "sharePercent": 10
+        },
+        {
+          "group": "scriptParseCompile",
+          "label": "Script Parsing & Compilation",
+          "durationMs": 80,
+          "sharePercent": 4.5
+        },
+        {
+          "group": "paintCompositeRender",
+          "label": "Rendering",
+          "durationMs": 32,
+          "sharePercent": 1.8
+        },
+        {
+          "group": "parseHTML",
+          "label": "Parse HTML & CSS",
+          "durationMs": 15,
+          "sharePercent": 0.8
+        }
+      ],
+      "bootupTime": [
+        {
+          "url": "Unattributable",
+          "totalMs": 820,
+          "scriptingMs": 18,
+          "parseCompileMs": 0
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/00ejc8m43vbi0.js",
+          "totalMs": 291,
+          "scriptingMs": 240,
+          "parseCompileMs": 5
+        },
+        {
+          "url": "https://www.nexlevr.app/",
+          "totalMs": 227,
+          "scriptingMs": 9,
+          "parseCompileMs": 2
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/3ksjoo0btt00u.js",
+          "totalMs": 173,
+          "scriptingMs": 95,
+          "parseCompileMs": 4
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/10muk0s002m9w.js",
+          "totalMs": 166,
+          "scriptingMs": 131,
+          "parseCompileMs": 4
+        }
+      ],
+      "longTasks": [
+        {
+          "url": "Unattributable",
+          "startTimeMs": 359,
+          "durationMs": 563,
+          "blockingContributionMs": 513
+        }
+      ]
+    },
+    {
+      "formFactor": "mobile",
+      "finalUrl": "https://www.nexlevr.app/",
+      "tbtDisplay": "2,180 ms",
+      "tbtScore": 6,
+      "maxPotentialFidDisplay": "1,600 ms",
+      "totalMainThreadMs": 6935,
+      "bootupDisplay": "1.9 s",
+      "longTaskCount": 15,
+      "workBreakdown": [
+        {
+          "group": "other",
+          "label": "Other",
+          "durationMs": 3585,
+          "sharePercent": 51.7
+        },
+        {
+          "group": "scriptEvaluation",
+          "label": "Script Evaluation",
+          "durationMs": 1858,
+          "sharePercent": 26.8
+        },
+        {
+          "group": "styleLayout",
+          "label": "Style & Layout",
+          "durationMs": 964,
+          "sharePercent": 13.9
+        },
+        {
+          "group": "paintCompositeRender",
+          "label": "Rendering",
+          "durationMs": 260,
+          "sharePercent": 3.8
+        },
+        {
+          "group": "scriptParseCompile",
+          "label": "Script Parsing & Compilation",
+          "durationMs": 162,
+          "sharePercent": 2.3
+        },
+        {
+          "group": "parseHTML",
+          "label": "Parse HTML & CSS",
+          "durationMs": 92,
+          "sharePercent": 1.3
+        },
+        {
+          "group": "garbageCollection",
+          "label": "Garbage Collection",
+          "durationMs": 13,
+          "sharePercent": 0.2
+        }
+      ],
+      "bootupTime": [
+        {
+          "url": "Unattributable",
+          "totalMs": 2682,
+          "scriptingMs": 17,
+          "parseCompileMs": 0
+        },
+        {
+          "url": "https://www.nexlevr.app/",
+          "totalMs": 1490,
+          "scriptingMs": 48,
+          "parseCompileMs": 32
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/37__ggdvp2c_k.js",
+          "totalMs": 1109,
+          "scriptingMs": 440,
+          "parseCompileMs": 28
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/00ejc8m43vbi0.js",
+          "totalMs": 1077,
+          "scriptingMs": 927,
+          "parseCompileMs": 25
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/turbopack-3ow1lydd359w6.js",
+          "totalMs": 259,
+          "scriptingMs": 256,
+          "parseCompileMs": 2
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/10muk0s002m9w.js",
+          "totalMs": 105,
+          "scriptingMs": 49,
+          "parseCompileMs": 27
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/2y12dpc3astfk.js",
+          "totalMs": 94,
+          "scriptingMs": 87,
+          "parseCompileMs": 4
+        }
+      ],
+      "longTasks": [
+        {
+          "url": "Unattributable",
+          "startTimeMs": 1798,
+          "durationMs": 1596,
+          "blockingContributionMs": 1546
+        },
+        {
+          "url": "https://www.nexlevr.app/",
+          "startTimeMs": 1357,
+          "durationMs": 321,
+          "blockingContributionMs": 271
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/turbopack-3ow1lydd359w6.js",
+          "startTimeMs": 3543,
+          "durationMs": 255,
+          "blockingContributionMs": 205
+        },
+        {
+          "url": "Unattributable",
+          "startTimeMs": 1027,
+          "durationMs": 187,
+          "blockingContributionMs": 137
+        },
+        {
+          "url": "https://www.nexlevr.app/",
+          "startTimeMs": 1678,
+          "durationMs": 120,
+          "blockingContributionMs": 70
+        },
+        {
+          "url": "Unattributable",
+          "startTimeMs": 1214,
+          "durationMs": 94,
+          "blockingContributionMs": 44
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/2y12dpc3astfk.js",
+          "startTimeMs": 4263,
+          "durationMs": 92,
+          "blockingContributionMs": 42
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/37__ggdvp2c_k.js",
+          "startTimeMs": 4178,
+          "durationMs": 85,
+          "blockingContributionMs": 35
+        },
+        {
+          "url": "Unattributable",
+          "startTimeMs": 946,
+          "durationMs": 81,
+          "blockingContributionMs": 31
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/00ejc8m43vbi0.js",
+          "startTimeMs": 3946,
+          "durationMs": 72,
+          "blockingContributionMs": 22
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/37__ggdvp2c_k.js",
+          "startTimeMs": 4110,
+          "durationMs": 68,
+          "blockingContributionMs": 18
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/00ejc8m43vbi0.js",
+          "startTimeMs": 3798,
+          "durationMs": 66,
+          "blockingContributionMs": 16
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/00ejc8m43vbi0.js",
+          "startTimeMs": 4018,
+          "durationMs": 61,
+          "blockingContributionMs": 11
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/37__ggdvp2c_k.js",
+          "startTimeMs": 4411,
+          "durationMs": 60,
+          "blockingContributionMs": 10
+        },
+        {
+          "url": "https://www.nexlevr.app/_next/static/chunks/00ejc8m43vbi0.js",
+          "startTimeMs": 4355,
+          "durationMs": 56,
+          "blockingContributionMs": 6
+        }
+      ]
+    }
+  ]
+}
