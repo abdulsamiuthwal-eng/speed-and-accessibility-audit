@@ -16,7 +16,12 @@
     "analyze:payload": "node scripts/analyze-payload.mjs",
     "analyze:mainthread": "node scripts/analyze-mainthread.mjs",
     "analyze:js": "node scripts/analyze-js-and-critical-path.mjs",
-    "analyze:day2": "npm run analyze:payload && npm run analyze:mainthread && npm run analyze:js && node scripts/generate-day02-summary.mjs"
+    "analyze:day2": "npm run analyze:payload && npm run analyze:mainthread && npm run analyze:js && node scripts/generate-day02-summary.mjs",
+    "audit:a11y:baseline": "node scripts/extract-a11y-baseline.mjs",
+    "audit:a11y:dom": "python scripts/audit-dom-semantics.py",
+    "audit:a11y:keyboard": "python scripts/audit-keyboard-and-motion.py",
+    "audit:a11y:contrast": "python scripts/audit-contrast.py",
+    "audit:day3": "npm run audit:a11y:baseline && npm run audit:a11y:dom && npm run audit:a11y:keyboard && npm run audit:a11y:contrast && node scripts/generate-day03-summary.mjs"
   },
   "author": "Abdul Sami <abdulsamiuthwal@gmail.com>",
   "license": "MIT"

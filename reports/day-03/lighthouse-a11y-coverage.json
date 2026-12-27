@@ -1,0 +1,891 @@
+{
+  "generatedAt": "2026-12-27T14:52:21.871Z",
+  "sourceDir": "reports/day-01",
+  "results": [
+    {
+      "formFactor": "desktop",
+      "finalUrl": "https://www.nexlevr.app/",
+      "score": 100,
+      "counts": {
+        "totalRefs": 77,
+        "passed": 28,
+        "failed": 0,
+        "manual": 10,
+        "notApplicable": 39
+      },
+      "failed": [],
+      "manual": [
+        {
+          "id": "focusable-controls",
+          "group": "other",
+          "weight": 0,
+          "title": "Interactive controls are keyboard focusable",
+          "score": null,
+          "scoreDisplayMode": "manual"
+        },
+        {
+          "id": "interactive-element-affordance",
+          "group": "other",
+          "weight": 0,
+          "title": "Interactive elements indicate their purpose and state",
+          "score": null,
+          "scoreDisplayMode": "manual"
+        },
+        {
+          "id": "logical-tab-order",
+          "group": "other",
+          "weight": 0,
+          "title": "The page has a logical tab order",
+          "score": null,
+          "scoreDisplayMode": "manual"
+        },
+        {
+          "id": "visual-order-follows-dom",
+          "group": "other",
+          "weight": 0,
+          "title": "Visual order on the page follows DOM order",
+          "score": null,
+          "scoreDisplayMode": "manual"
+        },
+        {
+          "id": "focus-traps",
+          "group": "other",
+          "weight": 0,
+          "title": "User focus is not accidentally trapped in a region",
+          "score": null,
+          "scoreDisplayMode": "manual"
+        },
+        {
+          "id": "managed-focus",
+          "group": "other",
+          "weight": 0,
+          "title": "The user's focus is directed to new content added to the page",
+          "score": null,
+          "scoreDisplayMode": "manual"
+        },
+        {
+          "id": "use-landmarks",
+          "group": "other",
+          "weight": 0,
+          "title": "HTML5 landmark elements are used to improve navigation",
+          "score": null,
+          "scoreDisplayMode": "manual"
+        },
+        {
+          "id": "offscreen-content-hidden",
+          "group": "other",
+          "weight": 0,
+          "title": "Offscreen content is hidden from assistive technology",
+          "score": null,
+          "scoreDisplayMode": "manual"
+        },
+        {
+          "id": "custom-controls-labels",
+          "group": "other",
+          "weight": 0,
+          "title": "Custom controls have associated labels",
+          "score": null,
+          "scoreDisplayMode": "manual"
+        },
+        {
+          "id": "custom-controls-roles",
+          "group": "other",
+          "weight": 0,
+          "title": "Custom controls have ARIA roles",
+          "score": null,
+          "scoreDisplayMode": "manual"
+        }
+      ],
+      "notApplicable": [
+        {
+          "id": "accesskeys",
+          "group": "a11y-navigation",
+          "weight": 0,
+          "title": "`[accesskey]` values are unique",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "aria-dialog-name",
+          "group": "a11y-aria",
+          "weight": 0,
+          "title": "Elements with `role=\"dialog\"` or `role=\"alertdialog\"` have accessible names.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "aria-input-field-name",
+          "group": "a11y-aria",
+          "weight": 0,
+          "title": "ARIA input fields have accessible names",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "aria-meter-name",
+          "group": "a11y-aria",
+          "weight": 0,
+          "title": "ARIA `meter` elements have accessible names",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "aria-progressbar-name",
+          "group": "a11y-aria",
+          "weight": 0,
+          "title": "ARIA `progressbar` elements have accessible names",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "aria-required-children",
+          "group": "a11y-aria",
+          "weight": 0,
+          "title": "Elements with an ARIA `[role]` that require children to contain a specific `[role]` have all required children.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "aria-required-parent",
+          "group": "a11y-aria",
+          "weight": 0,
+          "title": "`[role]`s are contained by their required parent element",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "aria-text",
+          "group": "a11y-aria",
+          "weight": 0,
+          "title": "Elements with the `role=text` attribute do not have focusable descendents.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "aria-toggle-field-name",
+          "group": "a11y-aria",
+          "weight": 0,
+          "title": "ARIA toggle fields have accessible names",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "aria-tooltip-name",
+          "group": "a11y-aria",
+          "weight": 0,
+          "title": "ARIA `tooltip` elements have accessible names",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "aria-treeitem-name",
+          "group": "a11y-aria",
+          "weight": 0,
+          "title": "ARIA `treeitem` elements have accessible names",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "bypass",
+          "group": "a11y-navigation",
+          "weight": 0,
+          "title": "The page contains a heading, skip link, or landmark region",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "definition-list",
+          "group": "a11y-tables-lists",
+          "weight": 0,
+          "title": "`<dl>`'s contain only properly-ordered `<dt>` and `<dd>` groups, `<script>`, `<template>` or `<div>` elements.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "dlitem",
+          "group": "a11y-tables-lists",
+          "weight": 0,
+          "title": "Definition list items are wrapped in `<dl>` elements",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "duplicate-id-aria",
+          "group": "a11y-aria",
+          "weight": 0,
+          "title": "ARIA IDs are unique",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "group": "a11y-names-labels",
+          "weight": 0,
+          "title": "No form fields have multiple labels",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "frame-title",
+          "group": "a11y-names-labels",
+          "weight": 0,
+          "title": "`<frame>` or `<iframe>` elements have a title",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "frame-title-unique",
+          "group": "a11y-names-labels",
+          "weight": 0,
+          "title": "Frames with the same title have the same purpose.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "html-xml-lang-mismatch",
+          "group": "a11y-language",
+          "weight": 0,
+          "title": "`<html>` element has an `[xml:lang]` attribute with the same base language as the `[lang]` attribute.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "input-button-name",
+          "group": "a11y-names-labels",
+          "weight": 0,
+          "title": "Input buttons have discernible text.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "input-image-alt",
+          "group": "a11y-names-labels",
+          "weight": 0,
+          "title": "`<input type=\"image\">` elements have `[alt]` text",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "label",
+          "group": "a11y-names-labels",
+          "weight": 0,
+          "title": "Form elements have associated labels",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "link-in-text-block",
+          "group": "a11y-color-contrast",
+          "weight": 0,
+          "title": "Links are distinguishable without relying on color.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "meta-refresh",
+          "group": "a11y-best-practices",
+          "weight": 0,
+          "title": "The document does not use `<meta http-equiv=\"refresh\">`",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "object-alt",
+          "group": "a11y-names-labels",
+          "weight": 0,
+          "title": "`<object>` elements have alternate text",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "select-name",
+          "group": "a11y-names-labels",
+          "weight": 0,
+          "title": "Select elements have associated label elements.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "skip-link",
+          "group": "a11y-names-labels",
+          "weight": 0,
+          "title": "Skip links are focusable.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "td-headers-attr",
+          "group": "a11y-tables-lists",
+          "weight": 0,
+          "title": "Cells in a `<table>` element that use the `[headers]` attribute refer to table cells within the same table.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "th-has-data-cells",
+          "group": "a11y-tables-lists",
+          "weight": 0,
+          "title": "`<th>` elements and elements with `[role=\"columnheader\"/\"rowheader\"]` have data cells they describe.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "valid-lang",
+          "group": "a11y-language",
+          "weight": 0,
+          "title": "`[lang]` attributes have a valid value",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "autocomplete-valid",
+          "group": "a11y-best-practices",
+          "weight": 0,
+          "title": "`autocomplete` attributes are used correctly",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "presentation-role-conflict",
+          "group": "a11y-best-practices",
+          "weight": 0,
+          "title": "Elements with `role=\"none\"` or `role=\"presentation\"` do not have conflicts",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "svg-img-alt",
+          "group": "a11y-best-practices",
+          "weight": 0,
+          "title": "SVG elements with an `img` role have an accessible text alternative",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "table-duplicate-name",
+          "group": "a11y-best-practices",
+          "weight": 0,
+          "title": "Tables have different content in the summary attribute and `<caption>`.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "empty-heading",
+          "group": "a11y-best-practices",
+          "weight": 0,
+          "title": "All heading elements contain content.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "aria-allowed-role",
+          "group": "a11y-best-practices",
+          "weight": 0,
+          "title": "Uses ARIA roles only on compatible elements",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "image-redundant-alt",
+          "group": "a11y-names-labels",
+          "weight": 0,
+          "title": "Image elements do not have `[alt]` attributes that are redundant text.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "table-fake-caption",
+          "group": "hidden",
+          "weight": 0,
+          "title": "Tables use `<caption>` instead of cells with the `[colspan]` attribute to indicate a caption.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "td-has-header",
+          "group": "hidden",
+          "weight": 0,
+          "title": "`<td>` elements in a large `<table>` have one or more table headers.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        }
+      ],
+      "passedIds": [
+        "aria-allowed-attr",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-roles",
+        "aria-valid-attr-value",
+        "aria-valid-attr",
+        "button-name",
+        "color-contrast",
+        "document-title",
+        "heading-order",
+        "html-has-lang",
+        "html-lang-valid",
+        "image-alt",
+        "link-name",
+        "list",
+        "listitem",
+        "meta-viewport",
+        "tabindex",
+        "target-size",
+        "video-caption",
+        "landmark-one-main",
+        "identical-links-same-purpose",
+        "label-content-name-mismatch"
+      ]
+    },
+    {
+      "formFactor": "mobile",
+      "finalUrl": "https://www.nexlevr.app/",
+      "score": 100,
+      "counts": {
+        "totalRefs": 77,
+        "passed": 27,
+        "failed": 0,
+        "manual": 10,
+        "notApplicable": 40
+      },
+      "failed": [],
+      "manual": [
+        {
+          "id": "focusable-controls",
+          "group": "other",
+          "weight": 0,
+          "title": "Interactive controls are keyboard focusable",
+          "score": null,
+          "scoreDisplayMode": "manual"
+        },
+        {
+          "id": "interactive-element-affordance",
+          "group": "other",
+          "weight": 0,
+          "title": "Interactive elements indicate their purpose and state",
+          "score": null,
+          "scoreDisplayMode": "manual"
+        },
+        {
+          "id": "logical-tab-order",
+          "group": "other",
+          "weight": 0,
+          "title": "The page has a logical tab order",
+          "score": null,
+          "scoreDisplayMode": "manual"
+        },
+        {
+          "id": "visual-order-follows-dom",
+          "group": "other",
+          "weight": 0,
+          "title": "Visual order on the page follows DOM order",
+          "score": null,
+          "scoreDisplayMode": "manual"
+        },
+        {
+          "id": "focus-traps",
+          "group": "other",
+          "weight": 0,
+          "title": "User focus is not accidentally trapped in a region",
+          "score": null,
+          "scoreDisplayMode": "manual"
+        },
+        {
+          "id": "managed-focus",
+          "group": "other",
+          "weight": 0,
+          "title": "The user's focus is directed to new content added to the page",
+          "score": null,
+          "scoreDisplayMode": "manual"
+        },
+        {
+          "id": "use-landmarks",
+          "group": "other",
+          "weight": 0,
+          "title": "HTML5 landmark elements are used to improve navigation",
+          "score": null,
+          "scoreDisplayMode": "manual"
+        },
+        {
+          "id": "offscreen-content-hidden",
+          "group": "other",
+          "weight": 0,
+          "title": "Offscreen content is hidden from assistive technology",
+          "score": null,
+          "scoreDisplayMode": "manual"
+        },
+        {
+          "id": "custom-controls-labels",
+          "group": "other",
+          "weight": 0,
+          "title": "Custom controls have associated labels",
+          "score": null,
+          "scoreDisplayMode": "manual"
+        },
+        {
+          "id": "custom-controls-roles",
+          "group": "other",
+          "weight": 0,
+          "title": "Custom controls have ARIA roles",
+          "score": null,
+          "scoreDisplayMode": "manual"
+        }
+      ],
+      "notApplicable": [
+        {
+          "id": "accesskeys",
+          "group": "a11y-navigation",
+          "weight": 0,
+          "title": "`[accesskey]` values are unique",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "aria-dialog-name",
+          "group": "a11y-aria",
+          "weight": 0,
+          "title": "Elements with `role=\"dialog\"` or `role=\"alertdialog\"` have accessible names.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "aria-input-field-name",
+          "group": "a11y-aria",
+          "weight": 0,
+          "title": "ARIA input fields have accessible names",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "aria-meter-name",
+          "group": "a11y-aria",
+          "weight": 0,
+          "title": "ARIA `meter` elements have accessible names",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "aria-progressbar-name",
+          "group": "a11y-aria",
+          "weight": 0,
+          "title": "ARIA `progressbar` elements have accessible names",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "aria-required-children",
+          "group": "a11y-aria",
+          "weight": 0,
+          "title": "Elements with an ARIA `[role]` that require children to contain a specific `[role]` have all required children.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "aria-required-parent",
+          "group": "a11y-aria",
+          "weight": 0,
+          "title": "`[role]`s are contained by their required parent element",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "aria-text",
+          "group": "a11y-aria",
+          "weight": 0,
+          "title": "Elements with the `role=text` attribute do not have focusable descendents.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "aria-toggle-field-name",
+          "group": "a11y-aria",
+          "weight": 0,
+          "title": "ARIA toggle fields have accessible names",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "aria-tooltip-name",
+          "group": "a11y-aria",
+          "weight": 0,
+          "title": "ARIA `tooltip` elements have accessible names",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "aria-treeitem-name",
+          "group": "a11y-aria",
+          "weight": 0,
+          "title": "ARIA `treeitem` elements have accessible names",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "bypass",
+          "group": "a11y-navigation",
+          "weight": 0,
+          "title": "The page contains a heading, skip link, or landmark region",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "definition-list",
+          "group": "a11y-tables-lists",
+          "weight": 0,
+          "title": "`<dl>`'s contain only properly-ordered `<dt>` and `<dd>` groups, `<script>`, `<template>` or `<div>` elements.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "dlitem",
+          "group": "a11y-tables-lists",
+          "weight": 0,
+          "title": "Definition list items are wrapped in `<dl>` elements",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "duplicate-id-aria",
+          "group": "a11y-aria",
+          "weight": 0,
+          "title": "ARIA IDs are unique",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "group": "a11y-names-labels",
+          "weight": 0,
+          "title": "No form fields have multiple labels",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "frame-title",
+          "group": "a11y-names-labels",
+          "weight": 0,
+          "title": "`<frame>` or `<iframe>` elements have a title",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "frame-title-unique",
+          "group": "a11y-names-labels",
+          "weight": 0,
+          "title": "Frames with the same title have the same purpose.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "html-xml-lang-mismatch",
+          "group": "a11y-language",
+          "weight": 0,
+          "title": "`<html>` element has an `[xml:lang]` attribute with the same base language as the `[lang]` attribute.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "input-button-name",
+          "group": "a11y-names-labels",
+          "weight": 0,
+          "title": "Input buttons have discernible text.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "input-image-alt",
+          "group": "a11y-names-labels",
+          "weight": 0,
+          "title": "`<input type=\"image\">` elements have `[alt]` text",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "label",
+          "group": "a11y-names-labels",
+          "weight": 0,
+          "title": "Form elements have associated labels",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "link-in-text-block",
+          "group": "a11y-color-contrast",
+          "weight": 0,
+          "title": "Links are distinguishable without relying on color.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "meta-refresh",
+          "group": "a11y-best-practices",
+          "weight": 0,
+          "title": "The document does not use `<meta http-equiv=\"refresh\">`",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "object-alt",
+          "group": "a11y-names-labels",
+          "weight": 0,
+          "title": "`<object>` elements have alternate text",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "select-name",
+          "group": "a11y-names-labels",
+          "weight": 0,
+          "title": "Select elements have associated label elements.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "skip-link",
+          "group": "a11y-names-labels",
+          "weight": 0,
+          "title": "Skip links are focusable.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "td-headers-attr",
+          "group": "a11y-tables-lists",
+          "weight": 0,
+          "title": "Cells in a `<table>` element that use the `[headers]` attribute refer to table cells within the same table.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "th-has-data-cells",
+          "group": "a11y-tables-lists",
+          "weight": 0,
+          "title": "`<th>` elements and elements with `[role=\"columnheader\"/\"rowheader\"]` have data cells they describe.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "valid-lang",
+          "group": "a11y-language",
+          "weight": 0,
+          "title": "`[lang]` attributes have a valid value",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "autocomplete-valid",
+          "group": "a11y-best-practices",
+          "weight": 0,
+          "title": "`autocomplete` attributes are used correctly",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "presentation-role-conflict",
+          "group": "a11y-best-practices",
+          "weight": 0,
+          "title": "Elements with `role=\"none\"` or `role=\"presentation\"` do not have conflicts",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "svg-img-alt",
+          "group": "a11y-best-practices",
+          "weight": 0,
+          "title": "SVG elements with an `img` role have an accessible text alternative",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "table-duplicate-name",
+          "group": "a11y-best-practices",
+          "weight": 0,
+          "title": "Tables have different content in the summary attribute and `<caption>`.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "empty-heading",
+          "group": "a11y-best-practices",
+          "weight": 0,
+          "title": "All heading elements contain content.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "aria-allowed-role",
+          "group": "a11y-best-practices",
+          "weight": 0,
+          "title": "Uses ARIA roles only on compatible elements",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "image-redundant-alt",
+          "group": "a11y-names-labels",
+          "weight": 0,
+          "title": "Image elements do not have `[alt]` attributes that are redundant text.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "group": "hidden",
+          "weight": 0,
+          "title": "Elements with visible text labels have matching accessible names.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "table-fake-caption",
+          "group": "hidden",
+          "weight": 0,
+          "title": "Tables use `<caption>` instead of cells with the `[colspan]` attribute to indicate a caption.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        },
+        {
+          "id": "td-has-header",
+          "group": "hidden",
+          "weight": 0,
+          "title": "`<td>` elements in a large `<table>` have one or more table headers.",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        }
+      ],
+      "passedIds": [
+        "aria-allowed-attr",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-hidden-body",
+        "aria-hidden-focus",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-roles",
+        "aria-valid-attr-value",
+        "aria-valid-attr",
+        "button-name",
+        "color-contrast",
+        "document-title",
+        "heading-order",
+        "html-has-lang",
+        "html-lang-valid",
+        "image-alt",
+        "link-name",
+        "list",
+        "listitem",
+        "meta-viewport",
+        "tabindex",
+        "target-size",
+        "video-caption",
+        "landmark-one-main",
+        "identical-links-same-purpose"
+      ]
+    }
+  ]
+}
