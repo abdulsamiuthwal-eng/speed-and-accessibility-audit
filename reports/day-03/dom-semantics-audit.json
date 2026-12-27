@@ -1,0 +1,1010 @@
+{
+  "generatedAt": "2026-12-27T14:56:50.543876+00:00",
+  "targetUrl": "https://www.nexlevr.app/",
+  "pagesAudited": 5,
+  "errors": [],
+  "results": [
+    {
+      "url": "https://nexlevr.janeeshp.com/",
+      "lang": "en",
+      "title": "Nexlevr | Digital Marketing, Design & AI Strategy Studio",
+      "metaViewport": "width=device-width, initial-scale=1",
+      "zoomDisabled": false,
+      "landmarks": {
+        "header": 1,
+        "nav": 2,
+        "main": 1,
+        "footer": 1,
+        "aside": 0
+      },
+      "navAriaLabels": [
+        {
+          "ariaLabel": "",
+          "ariaLabelledby": ""
+        },
+        {
+          "ariaLabel": "Pages",
+          "ariaLabelledby": ""
+        }
+      ],
+      "hasSkipLink": false,
+      "firstLinks": [
+        {
+          "text": "Nexlevr home",
+          "href": "/"
+        },
+        {
+          "text": "Nexus",
+          "href": "/"
+        },
+        {
+          "text": "Proof",
+          "href": "/proof"
+        },
+        {
+          "text": "Blast",
+          "href": "/blast"
+        },
+        {
+          "text": "Tasks",
+          "href": "/tasks"
+        }
+      ],
+      "h1Count": 1,
+      "headingsCount": 7,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Nexlevr: digital marketing, design and AI strategy studio",
+          "visible": true
+        },
+        {
+          "level": 2,
+          "text": "We turn AI into business advantage.",
+          "visible": true
+        },
+        {
+          "level": 2,
+          "text": "What should we build for you?",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Your business, running on Nexlevr Magic.",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Brands customers can't scroll past.",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Growth that compounds.",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Your own AI, built on your data.",
+          "visible": true
+        }
+      ],
+      "headingSkips": [],
+      "imageCount": 10,
+      "imagesMissingAlt": [],
+      "videoCount": 1,
+      "videos": [
+        {
+          "src": "/hero-film-v3.mp4",
+          "poster": "/hero-film-v2-poster.jpg",
+          "autoplay": true,
+          "loop": true,
+          "muted": true,
+          "controls": false,
+          "preload": "auto",
+          "ariaLabel": "The Unfair Advantage, a film by Nexlevr founder Janeesh P",
+          "ariaHidden": "",
+          "pausedAfterLoad": false,
+          "hasTrack": false
+        }
+      ],
+      "canvasCount": 0,
+      "canvases": [],
+      "svgsWithoutRole": 0,
+      "unnamedControls": [],
+      "genericLinkTexts": [],
+      "smallTargetsCount": 2,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Back to top",
+          "width": 96,
+          "height": 21
+        },
+        {
+          "tag": "a",
+          "text": "Cookie policy",
+          "width": 100,
+          "height": 19
+        }
+      ],
+      "targetBlankNoRel": 0,
+      "cssReducedMotionRules": 10,
+      "internalLinks": [
+        "/",
+        "/proof",
+        "/blast",
+        "/tasks",
+        "/rules",
+        "https://cal.com/janeesh",
+        "https://wa.me/917603914829?text=Hi%20Nexlevr%2C%20I'd%20like%20to%20talk%20about%20AI%20agents%20and%20automation.",
+        "/ai-automation",
+        "https://wa.me/917603914829?text=Hi%20Nexlevr%2C%20I'd%20like%20to%20talk%20about%20AI-powered%20brands%20and%20digital%20experiences.",
+        "/branding-and-web-design",
+        "https://wa.me/917603914829?text=Hi%20Nexlevr%2C%20I'd%20like%20to%20talk%20about%20Digital%20marketing%20and%20AI%20growth.",
+        "/ai-marketing",
+        "https://wa.me/917603914829?text=Hi%20Nexlevr%2C%20I'd%20like%20to%20talk%20about%20Custom%20AI%20products%20and%20systems.",
+        "/custom-ai-products",
+        "https://www.instagram.com/nexlevr/",
+        "https://www.linkedin.com/company/103313540/",
+        "https://github.com/Nexlevr",
+        "https://wa.me/917603914829?text=Hi%20NexLevr",
+        "/cookie-policy"
+      ],
+      "resolvedInternalLinks": [
+        "https://nexlevr.janeeshp.com/proof",
+        "https://nexlevr.janeeshp.com/blast",
+        "https://nexlevr.janeeshp.com/tasks",
+        "https://nexlevr.janeeshp.com/rules",
+        "https://nexlevr.janeeshp.com/ai-automation",
+        "https://nexlevr.janeeshp.com/branding-and-web-design",
+        "https://nexlevr.janeeshp.com/ai-marketing",
+        "https://nexlevr.janeeshp.com/custom-ai-products",
+        "https://nexlevr.janeeshp.com/cookie-policy"
+      ]
+    },
+    {
+      "url": "https://nexlevr.janeeshp.com/proof",
+      "lang": "en",
+      "title": "Proof of Work: Projects We've Shipped | Nexlevr",
+      "metaViewport": "width=device-width, initial-scale=1",
+      "zoomDisabled": false,
+      "landmarks": {
+        "header": 1,
+        "nav": 2,
+        "main": 1,
+        "footer": 1,
+        "aside": 0
+      },
+      "navAriaLabels": [
+        {
+          "ariaLabel": "",
+          "ariaLabelledby": ""
+        },
+        {
+          "ariaLabel": "Pages",
+          "ariaLabelledby": ""
+        }
+      ],
+      "hasSkipLink": false,
+      "firstLinks": [
+        {
+          "text": "Nexlevr home",
+          "href": "/"
+        },
+        {
+          "text": "Nexus",
+          "href": "/"
+        },
+        {
+          "text": "Proof",
+          "href": "/proof"
+        },
+        {
+          "text": "Blast",
+          "href": "/blast"
+        },
+        {
+          "text": "Tasks",
+          "href": "/tasks"
+        }
+      ],
+      "h1Count": 1,
+      "headingsCount": 3,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Work we\u2019ve shipped.",
+          "visible": true
+        },
+        {
+          "level": 2,
+          "text": "Show me your certificate.",
+          "visible": true
+        },
+        {
+          "level": 2,
+          "text": "nexlevr /\u02c8n\u025bks\u02ccl\u025bv.\u0259r/",
+          "visible": true
+        }
+      ],
+      "headingSkips": [],
+      "imageCount": 138,
+      "imagesMissingAlt": [],
+      "videoCount": 0,
+      "videos": [],
+      "canvasCount": 0,
+      "canvases": [],
+      "svgsWithoutRole": 0,
+      "unnamedControls": [
+        {
+          "tag": "input",
+          "href": "",
+          "className": "robot-input"
+        }
+      ],
+      "genericLinkTexts": [],
+      "smallTargetsCount": 3,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "public intern directory",
+          "width": 193,
+          "height": 23
+        },
+        {
+          "tag": "a",
+          "text": "Back to top",
+          "width": 96,
+          "height": 21
+        },
+        {
+          "tag": "a",
+          "text": "Cookie policy",
+          "width": 100,
+          "height": 19
+        }
+      ],
+      "targetBlankNoRel": 0,
+      "cssReducedMotionRules": 11,
+      "internalLinks": [
+        "/",
+        "/proof",
+        "/blast",
+        "/tasks",
+        "/rules",
+        "https://cal.com/janeesh",
+        "https://github.com/Nexlevr/Intern-Directory",
+        "https://www.instagram.com/nexlevr/",
+        "https://www.linkedin.com/company/103313540/",
+        "https://github.com/Nexlevr",
+        "https://wa.me/917603914829?text=Hi%20NexLevr",
+        "/cookie-policy"
+      ],
+      "resolvedInternalLinks": [
+        "https://nexlevr.janeeshp.com/",
+        "https://nexlevr.janeeshp.com/blast",
+        "https://nexlevr.janeeshp.com/tasks",
+        "https://nexlevr.janeeshp.com/rules",
+        "https://nexlevr.janeeshp.com/cookie-policy"
+      ]
+    },
+    {
+      "url": "https://nexlevr.janeeshp.com/blast",
+      "lang": "en",
+      "title": "Blast: Nexlevr Stickers and Projects | Nexlevr",
+      "metaViewport": "width=device-width, initial-scale=1",
+      "zoomDisabled": false,
+      "landmarks": {
+        "header": 1,
+        "nav": 2,
+        "main": 1,
+        "footer": 1,
+        "aside": 0
+      },
+      "navAriaLabels": [
+        {
+          "ariaLabel": "",
+          "ariaLabelledby": ""
+        },
+        {
+          "ariaLabel": "Pages",
+          "ariaLabelledby": ""
+        }
+      ],
+      "hasSkipLink": false,
+      "firstLinks": [
+        {
+          "text": "Nexlevr home",
+          "href": "/"
+        },
+        {
+          "text": "Nexus",
+          "href": "/"
+        },
+        {
+          "text": "Proof",
+          "href": "/proof"
+        },
+        {
+          "text": "Blast",
+          "href": "/blast"
+        },
+        {
+          "text": "Tasks",
+          "href": "/tasks"
+        }
+      ],
+      "h1Count": 1,
+      "headingsCount": 2,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Blast",
+          "visible": true
+        },
+        {
+          "level": 2,
+          "text": "Projects that stuck.",
+          "visible": true
+        }
+      ],
+      "headingSkips": [],
+      "imageCount": 17,
+      "imagesMissingAlt": [],
+      "videoCount": 0,
+      "videos": [],
+      "canvasCount": 0,
+      "canvases": [],
+      "svgsWithoutRole": 0,
+      "unnamedControls": [],
+      "genericLinkTexts": [],
+      "smallTargetsCount": 2,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Back to top",
+          "width": 96,
+          "height": 21
+        },
+        {
+          "tag": "a",
+          "text": "Cookie policy",
+          "width": 100,
+          "height": 19
+        }
+      ],
+      "targetBlankNoRel": 0,
+      "cssReducedMotionRules": 10,
+      "internalLinks": [
+        "/",
+        "/proof",
+        "/blast",
+        "/tasks",
+        "/rules",
+        "https://cal.com/janeesh",
+        "/blog/short-form-styles-portfolio",
+        "/blog/nexlevr-business-dashboard",
+        "/blog/nexlevr-learners-platform",
+        "/blog/rawmode-studio-website",
+        "https://www.instagram.com/nexlevr/",
+        "https://www.linkedin.com/company/103313540/",
+        "https://github.com/Nexlevr",
+        "https://wa.me/917603914829?text=Hi%20NexLevr",
+        "/cookie-policy"
+      ],
+      "resolvedInternalLinks": [
+        "https://nexlevr.janeeshp.com/",
+        "https://nexlevr.janeeshp.com/proof",
+        "https://nexlevr.janeeshp.com/tasks",
+        "https://nexlevr.janeeshp.com/rules",
+        "https://nexlevr.janeeshp.com/blog/short-form-styles-portfolio",
+        "https://nexlevr.janeeshp.com/blog/nexlevr-business-dashboard",
+        "https://nexlevr.janeeshp.com/blog/nexlevr-learners-platform",
+        "https://nexlevr.janeeshp.com/blog/rawmode-studio-website",
+        "https://nexlevr.janeeshp.com/cookie-policy"
+      ]
+    },
+    {
+      "url": "https://nexlevr.janeeshp.com/tasks",
+      "lang": "en",
+      "title": "Internship Tasks: 44 Roles, 352 Proof-of-Work Tasks",
+      "metaViewport": "width=device-width, initial-scale=1",
+      "zoomDisabled": false,
+      "landmarks": {
+        "header": 1,
+        "nav": 2,
+        "main": 1,
+        "footer": 1,
+        "aside": 0
+      },
+      "navAriaLabels": [
+        {
+          "ariaLabel": "",
+          "ariaLabelledby": ""
+        },
+        {
+          "ariaLabel": "Pages",
+          "ariaLabelledby": ""
+        }
+      ],
+      "hasSkipLink": false,
+      "firstLinks": [
+        {
+          "text": "Nexlevr home",
+          "href": "/"
+        },
+        {
+          "text": "Nexus",
+          "href": "/"
+        },
+        {
+          "text": "Proof",
+          "href": "/proof"
+        },
+        {
+          "text": "Blast",
+          "href": "/blast"
+        },
+        {
+          "text": "Tasks",
+          "href": "/tasks"
+        }
+      ],
+      "h1Count": 1,
+      "headingsCount": 52,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Nexlevr internship roles and tasks",
+          "visible": true
+        },
+        {
+          "level": 2,
+          "text": "AI Fluency & Building",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "AI Adoption",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Prompt Engineering",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "AI Systems Analyst",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Agentic AI Developer",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "AI Integration",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "AI Knowledge Systems",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Autonomous Systems & Robotics",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Workflow Automation (No-Code)",
+          "visible": true
+        },
+        {
+          "level": 2,
+          "text": "Cyber & AI Security",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Security Awareness",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Social Engineering Research",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "AI Application Security",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "AI Red Team",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "SOC & Threat Hunting",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Cloud Security",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Quantum Readiness Research",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Network & IT Fundamentals",
+          "visible": true
+        },
+        {
+          "level": 2,
+          "text": "Investigations & Digital Trust",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "OSINT Investigator",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Misinformation Research",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Deepfake Verification Analyst",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Fraud Intelligence",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Digital Forensics",
+          "visible": true
+        },
+        {
+          "level": 2,
+          "text": "Ethics, Law & Governance",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "AI Critical Review",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Tech Ethics Research",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Cyber Law & Data Privacy",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "AI Policy Research",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Privacy Engineering",
+          "visible": true
+        },
+        {
+          "level": 2,
+          "text": "Psychology & Human Behaviour",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Human Factors",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Behavioural Research",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Digital Wellbeing Program",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Victim Support & Outreach",
+          "visible": true
+        },
+        {
+          "level": 2,
+          "text": "Data, Design & Product",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "UX Design",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Data Analyst",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "AI Product",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Strategy & Operations",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "AI-Native Full Stack",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "AI Filmmaking & Video Editing",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Cloud & DevOps",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Data Engineering & MLOps",
+          "visible": true
+        },
+        {
+          "level": 2,
+          "text": "Communication, Creativity & Learning",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Content & Storytelling",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "AI Digital Marketing",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Partnerships & Outreach",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Global Communications",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Learning Design",
+          "visible": true
+        },
+        {
+          "level": 3,
+          "text": "Leadership & Community Building",
+          "visible": true
+        }
+      ],
+      "headingSkips": [],
+      "imageCount": 11,
+      "imagesMissingAlt": [],
+      "videoCount": 0,
+      "videos": [],
+      "canvasCount": 0,
+      "canvases": [],
+      "svgsWithoutRole": 0,
+      "unnamedControls": [
+        {
+          "tag": "input",
+          "href": "",
+          "className": "w-full rounded-full bg-transparent py-3 pr-3 pl-12 text-[15p"
+        }
+      ],
+      "genericLinkTexts": [],
+      "smallTargetsCount": 2,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Back to top",
+          "width": 96,
+          "height": 21
+        },
+        {
+          "tag": "a",
+          "text": "Cookie policy",
+          "width": 100,
+          "height": 19
+        }
+      ],
+      "targetBlankNoRel": 0,
+      "cssReducedMotionRules": 10,
+      "internalLinks": [
+        "/",
+        "/proof",
+        "/blast",
+        "/tasks",
+        "/rules",
+        "https://cal.com/janeesh",
+        "/resources/ai-adoption",
+        "/resources/prompt-engineering",
+        "/resources/ai-systems-analyst",
+        "/resources/agentic-ai-developer",
+        "/resources/ai-integration",
+        "/resources/ai-knowledge-systems",
+        "/resources/autonomous-systems-robotics",
+        "/resources/workflow-automation",
+        "/resources/security-awareness",
+        "/resources/social-engineering-research",
+        "/resources/ai-application-security",
+        "/resources/ai-red-team",
+        "/resources/soc-threat-hunting",
+        "/resources/cloud-security",
+        "/resources/quantum-readiness-research",
+        "/resources/network-it-fundamentals",
+        "/resources/osint-investigator",
+        "/resources/misinformation-research",
+        "/resources/deepfake-verification-analyst",
+        "/resources/fraud-intelligence",
+        "/resources/digital-forensics",
+        "/resources/ai-critical-review",
+        "/resources/tech-ethics-research",
+        "/resources/cyber-law-dpdp",
+        "/resources/ai-policy-research",
+        "/resources/privacy-engineering",
+        "/resources/human-factors",
+        "/resources/behavioural-research",
+        "/resources/digital-wellbeing-program",
+        "/resources/victim-support-outreach",
+        "/resources/ux-design",
+        "/resources/data-analyst",
+        "/resources/ai-product",
+        "/resources/strategy-operations",
+        "/resources/ai-native-full-stack",
+        "/resources/ai-filmmaking-video-editing",
+        "/resources/cloud-devops",
+        "/resources/data-engineering-mlops",
+        "/resources/content-storytelling",
+        "/resources/ai-digital-marketing",
+        "/resources/partnerships-outreach",
+        "/resources/global-communications",
+        "/resources/learning-design",
+        "/resources/leadership-community",
+        "https://www.instagram.com/nexlevr/",
+        "https://www.linkedin.com/company/103313540/",
+        "https://github.com/Nexlevr",
+        "https://wa.me/917603914829?text=Hi%20NexLevr",
+        "/cookie-policy"
+      ],
+      "resolvedInternalLinks": [
+        "https://nexlevr.janeeshp.com/",
+        "https://nexlevr.janeeshp.com/proof",
+        "https://nexlevr.janeeshp.com/blast",
+        "https://nexlevr.janeeshp.com/rules",
+        "https://nexlevr.janeeshp.com/resources/ai-adoption",
+        "https://nexlevr.janeeshp.com/resources/prompt-engineering",
+        "https://nexlevr.janeeshp.com/resources/ai-systems-analyst",
+        "https://nexlevr.janeeshp.com/resources/agentic-ai-developer",
+        "https://nexlevr.janeeshp.com/resources/ai-integration",
+        "https://nexlevr.janeeshp.com/resources/ai-knowledge-systems",
+        "https://nexlevr.janeeshp.com/resources/autonomous-systems-robotics",
+        "https://nexlevr.janeeshp.com/resources/workflow-automation",
+        "https://nexlevr.janeeshp.com/resources/security-awareness",
+        "https://nexlevr.janeeshp.com/resources/social-engineering-research",
+        "https://nexlevr.janeeshp.com/resources/ai-application-security",
+        "https://nexlevr.janeeshp.com/resources/ai-red-team",
+        "https://nexlevr.janeeshp.com/resources/soc-threat-hunting",
+        "https://nexlevr.janeeshp.com/resources/cloud-security",
+        "https://nexlevr.janeeshp.com/resources/quantum-readiness-research",
+        "https://nexlevr.janeeshp.com/resources/network-it-fundamentals",
+        "https://nexlevr.janeeshp.com/resources/osint-investigator",
+        "https://nexlevr.janeeshp.com/resources/misinformation-research",
+        "https://nexlevr.janeeshp.com/resources/deepfake-verification-analyst",
+        "https://nexlevr.janeeshp.com/resources/fraud-intelligence",
+        "https://nexlevr.janeeshp.com/resources/digital-forensics",
+        "https://nexlevr.janeeshp.com/resources/ai-critical-review",
+        "https://nexlevr.janeeshp.com/resources/tech-ethics-research",
+        "https://nexlevr.janeeshp.com/resources/cyber-law-dpdp",
+        "https://nexlevr.janeeshp.com/resources/ai-policy-research",
+        "https://nexlevr.janeeshp.com/resources/privacy-engineering",
+        "https://nexlevr.janeeshp.com/resources/human-factors",
+        "https://nexlevr.janeeshp.com/resources/behavioural-research",
+        "https://nexlevr.janeeshp.com/resources/digital-wellbeing-program",
+        "https://nexlevr.janeeshp.com/resources/victim-support-outreach",
+        "https://nexlevr.janeeshp.com/resources/ux-design",
+        "https://nexlevr.janeeshp.com/resources/data-analyst",
+        "https://nexlevr.janeeshp.com/resources/ai-product",
+        "https://nexlevr.janeeshp.com/resources/strategy-operations",
+        "https://nexlevr.janeeshp.com/resources/ai-native-full-stack",
+        "https://nexlevr.janeeshp.com/resources/ai-filmmaking-video-editing",
+        "https://nexlevr.janeeshp.com/resources/cloud-devops",
+        "https://nexlevr.janeeshp.com/resources/data-engineering-mlops",
+        "https://nexlevr.janeeshp.com/resources/content-storytelling",
+        "https://nexlevr.janeeshp.com/resources/ai-digital-marketing",
+        "https://nexlevr.janeeshp.com/resources/partnerships-outreach",
+        "https://nexlevr.janeeshp.com/resources/global-communications",
+        "https://nexlevr.janeeshp.com/resources/learning-design",
+        "https://nexlevr.janeeshp.com/resources/leadership-community",
+        "https://nexlevr.janeeshp.com/cookie-policy"
+      ]
+    },
+    {
+      "url": "https://nexlevr.janeeshp.com/rules",
+      "lang": "en",
+      "title": "Free Online Internship with Certificate | Nexlevr",
+      "metaViewport": "width=device-width, initial-scale=1",
+      "zoomDisabled": false,
+      "landmarks": {
+        "header": 1,
+        "nav": 2,
+        "main": 1,
+        "footer": 1,
+        "aside": 0
+      },
+      "navAriaLabels": [
+        {
+          "ariaLabel": "",
+          "ariaLabelledby": ""
+        },
+        {
+          "ariaLabel": "Pages",
+          "ariaLabelledby": ""
+        }
+      ],
+      "hasSkipLink": false,
+      "firstLinks": [
+        {
+          "text": "Nexlevr home",
+          "href": "/"
+        },
+        {
+          "text": "Nexus",
+          "href": "/"
+        },
+        {
+          "text": "Proof",
+          "href": "/proof"
+        },
+        {
+          "text": "Blast",
+          "href": "/blast"
+        },
+        {
+          "text": "Tasks",
+          "href": "/tasks"
+        }
+      ],
+      "h1Count": 1,
+      "headingsCount": 10,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Seven steps to your certificate.",
+          "visible": true
+        },
+        {
+          "level": 2,
+          "text": "Choose your domain",
+          "visible": true
+        },
+        {
+          "level": 2,
+          "text": "Pick a track",
+          "visible": false
+        },
+        {
+          "level": 2,
+          "text": "Complete every task in that track",
+          "visible": false
+        },
+        {
+          "level": 2,
+          "text": "Share your work publicly",
+          "visible": false
+        },
+        {
+          "level": 2,
+          "text": "Email us your links",
+          "visible": false
+        },
+        {
+          "level": 2,
+          "text": "We verify your work",
+          "visible": false
+        },
+        {
+          "level": 2,
+          "text": "Receive your certificate",
+          "visible": false
+        },
+        {
+          "level": 2,
+          "text": "Watch how it works.",
+          "visible": true
+        },
+        {
+          "level": 2,
+          "text": "Skip the coffee. Just scan and make us blush.",
+          "visible": true
+        }
+      ],
+      "headingSkips": [],
+      "imageCount": 13,
+      "imagesMissingAlt": [],
+      "videoCount": 0,
+      "videos": [],
+      "canvasCount": 0,
+      "canvases": [],
+      "svgsWithoutRole": 1,
+      "unnamedControls": [],
+      "genericLinkTexts": [],
+      "smallTargetsCount": 2,
+      "smallTargets": [
+        {
+          "tag": "a",
+          "text": "Back to top",
+          "width": 96,
+          "height": 21
+        },
+        {
+          "tag": "a",
+          "text": "Cookie policy",
+          "width": 100,
+          "height": 19
+        }
+      ],
+      "targetBlankNoRel": 0,
+      "cssReducedMotionRules": 10,
+      "internalLinks": [
+        "/",
+        "/proof",
+        "/blast",
+        "/tasks",
+        "/rules",
+        "https://cal.com/janeesh",
+        "https://whatsapp.com/channel/0029VagpP7n6RGJARH1bEJ2Z",
+        "https://www.linkedin.com/company/103313540/",
+        "https://github.com/Nexlevr",
+        "https://www.instagram.com/nexlevr/",
+        "https://wa.me/917603914829?text=Hi%20NexLevr",
+        "/cookie-policy"
+      ],
+      "resolvedInternalLinks": [
+        "https://nexlevr.janeeshp.com/",
+        "https://nexlevr.janeeshp.com/proof",
+        "https://nexlevr.janeeshp.com/blast",
+        "https://nexlevr.janeeshp.com/tasks",
+        "https://nexlevr.janeeshp.com/cookie-policy"
+      ]
+    }
+  ]
+}
