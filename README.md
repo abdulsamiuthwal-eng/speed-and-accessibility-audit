@@ -28,20 +28,28 @@ speed-and-accessibility-audit/
 │   ├── analyze-payload.mjs          # Resource payload & image waste analyzer
 │   ├── analyze-mainthread.mjs       # Main-thread, long-task & bootup analyzer
 │   ├── analyze-js-and-critical-path.mjs # Unused/legacy JS & render-blocking CSS
-│   └── generate-day02-summary.mjs   # Consolidated Day 2 CWV summary builder
+│   ├── generate-day02-summary.mjs   # Consolidated Day 2 CWV summary builder
+│   ├── extract-a11y-baseline.mjs    # Lighthouse manual a11y gap extractor
+│   ├── audit-dom-semantics.py       # Multi-route DOM/landmark/media audit
+│   ├── audit-keyboard-and-motion.py # Tab focus ring & reduced-motion audit
+│   ├── audit-contrast.py            # Computed WCAG 2.1 AA contrast checker
+│   └── generate-day03-summary.mjs   # Consolidated Day 3 a11y summary builder
 ├── reports/
 │   ├── day-01/                      # Real Day 1 baseline outputs
-│   └── day-02/                      # Real Day 2 deep-dive reports
+│   ├── day-02/                      # Real Day 2 deep-dive reports
+│   └── day-03/                      # Real Day 3 multi-route WCAG audit reports
 └── docs/
     ├── DAY-01-LOG.md                # Day 1 work log and next steps
     ├── DAY-02-LOG.md                # Day 2 CWV deep-dive log and root causes
+    ├── DAY-03-LOG.md                # Day 3 accessibility sweep log
+    ├── WCAG-CHECKLIST.md            # WCAG 2.1 AA live compliance matrix
     ├── FINDINGS-BACKLOG.md          # Prioritized performance & a11y issues
     └── BEFORE-AFTER.md              # Before/after score comparison tracker
 ```
 
 ## Quick Start
 
-Requires Node.js >= 20 and Google Chrome (or `CHROME_PATH` set).
+Requires Node.js >= 20 and Google Chrome (or `CHROME_PATH` set). Day 3 scripts additionally use Python 3.10+ with Playwright (`pip install playwright && playwright install chromium`).
 
 ```bash
 # 1. Inspect redirect chain and HTTP response headers
@@ -56,6 +64,9 @@ npm run audit:summary
 
 # 4. Run Day 2 deep-dive analyzers on baseline JSON reports
 npm run analyze:day2
+
+# 5. Run Day 3 live WCAG 2.1 AA accessibility sweep
+npm run audit:day3
 ```
 
 ## 10-Day Roadmap
@@ -64,7 +75,7 @@ npm run analyze:day2
 | --- | --- | --- |
 | **Day 1** | Repo setup, audit harness, live redirect/header check, Lighthouse baseline | Done |
 | **Day 2** | Deep dive into Core Web Vitals (LCP, TBT, CLS, render-blocking assets) | Done |
-| **Day 3** | Full accessibility sweep (WCAG 2.1 AA, contrast, ARIA, keyboard nav) | Pending |
+| **Day 3** | Full accessibility sweep (WCAG 2.1 AA, contrast, ARIA, keyboard nav) | Done |
 | **Day 4** | Multi-route crawl & image/font/bundle payload audit | Pending |
 | **Day 5** | Create fixes branch + local reproducible harness matching top findings | Pending |
 | **Day 6** | Performance fixes (images, caching, critical rendering path, scripts) | Pending |
