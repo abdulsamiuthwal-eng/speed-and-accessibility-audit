@@ -21,7 +21,13 @@
     "audit:a11y:dom": "python scripts/audit-dom-semantics.py",
     "audit:a11y:keyboard": "python scripts/audit-keyboard-and-motion.py",
     "audit:a11y:contrast": "python scripts/audit-contrast.py",
-    "audit:day3": "npm run audit:a11y:baseline && npm run audit:a11y:dom && npm run audit:a11y:keyboard && npm run audit:a11y:contrast && node scripts/generate-day03-summary.mjs"
+    "audit:day3": "npm run audit:a11y:baseline && npm run audit:a11y:dom && npm run audit:a11y:keyboard && npm run audit:a11y:contrast && node scripts/generate-day03-summary.mjs",
+    "audit:d4:payload": "python scripts/audit-multi-route-payload.py",
+    "audit:d4:media": "node scripts/audit-media-assets.mjs",
+    "audit:d4:fonts": "python scripts/audit-fonts.py",
+    "audit:d4:images": "python scripts/audit-images.py",
+    "audit:d4:bundles": "python scripts/audit-bundle-caching.py",
+    "audit:day4": "npm run audit:d4:payload && npm run audit:d4:media && npm run audit:d4:fonts && npm run audit:d4:images && npm run audit:d4:bundles && node scripts/generate-day04-summary.mjs"
   },
   "author": "Abdul Sami <abdulsamiuthwal@gmail.com>",
   "license": "MIT"
