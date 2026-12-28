@@ -1,0 +1,199 @@
+{
+  "generatedAt": "2026-12-28T07:14:51.335063+00:00",
+  "url": "https://nexlevr.janeeshp.com/",
+  "fontRequests": 8,
+  "totalFontBytes": 197508,
+  "totalFontKiB": 192.9,
+  "loadedFacesCount": 6,
+  "unloadedFacesCount": 6,
+  "preloadCount": 8,
+  "nonSwapFacesCount": 5,
+  "fontResponses": [
+    {
+      "url": "https://nexlevr.janeeshp.com/_next/static/media/InterTight-s.p.3fofz6dws3mg0.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "sizeBytes": 44916,
+      "kib": 43.9
+    },
+    {
+      "url": "https://nexlevr.janeeshp.com/_next/static/media/Satoshi_Medium-s.p.1jgchyhj64537.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "sizeBytes": 25596,
+      "kib": 25.0
+    },
+    {
+      "url": "https://nexlevr.janeeshp.com/_next/static/media/Satoshi_Regular-s.p.0dvfn5g0xv8bu.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "sizeBytes": 25516,
+      "kib": 24.9
+    },
+    {
+      "url": "https://nexlevr.janeeshp.com/_next/static/media/Satoshi_Bold-s.p.2_-zzs2una4mm.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "sizeBytes": 25328,
+      "kib": 24.7
+    },
+    {
+      "url": "https://nexlevr.janeeshp.com/_next/static/media/GeistMono-s.p.0r6juujl39pe6.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "sizeBytes": 23108,
+      "kib": 22.6
+    },
+    {
+      "url": "https://nexlevr.janeeshp.com/_next/static/media/SpaceGrotesk-s.p.2cyn07wtgehh0.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "sizeBytes": 22320,
+      "kib": 21.8
+    },
+    {
+      "url": "https://nexlevr.janeeshp.com/_next/static/media/InstrumentSerif_Italic-s.p.3j3877k49yy0l.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "sizeBytes": 15684,
+      "kib": 15.3
+    },
+    {
+      "url": "https://nexlevr.janeeshp.com/_next/static/media/InstrumentSerif_Regular-s.p.1g73gv09-xcb6.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "sizeBytes": 15040,
+      "kib": 14.7
+    }
+  ],
+  "preloads": [
+    {
+      "href": "/_next/static/media/GeistMono-s.p.0r6juujl39pe6.woff2",
+      "type": "font/woff2",
+      "crossorigin": ""
+    },
+    {
+      "href": "/_next/static/media/InstrumentSerif_Italic-s.p.3j3877k49yy0l.woff2",
+      "type": "font/woff2",
+      "crossorigin": ""
+    },
+    {
+      "href": "/_next/static/media/InstrumentSerif_Regular-s.p.1g73gv09-xcb6.woff2",
+      "type": "font/woff2",
+      "crossorigin": ""
+    },
+    {
+      "href": "/_next/static/media/InterTight-s.p.3fofz6dws3mg0.woff2",
+      "type": "font/woff2",
+      "crossorigin": ""
+    },
+    {
+      "href": "/_next/static/media/Satoshi_Bold-s.p.2_-zzs2una4mm.woff2",
+      "type": "font/woff2",
+      "crossorigin": ""
+    },
+    {
+      "href": "/_next/static/media/Satoshi_Medium-s.p.1jgchyhj64537.woff2",
+      "type": "font/woff2",
+      "crossorigin": ""
+    },
+    {
+      "href": "/_next/static/media/Satoshi_Regular-s.p.0dvfn5g0xv8bu.woff2",
+      "type": "font/woff2",
+      "crossorigin": ""
+    },
+    {
+      "href": "/_next/static/media/SpaceGrotesk-s.p.2cyn07wtgehh0.woff2",
+      "type": "font/woff2",
+      "crossorigin": ""
+    }
+  ],
+  "cssFontFaces": [
+    {
+      "family": "geistMono",
+      "weight": "100 900",
+      "display": "swap",
+      "unicodeRange": "full"
+    },
+    {
+      "family": "geistMono Fallback",
+      "weight": "400",
+      "display": "auto (default)",
+      "unicodeRange": "full"
+    },
+    {
+      "family": "spaceGrotesk",
+      "weight": "400 700",
+      "display": "swap",
+      "unicodeRange": "full"
+    },
+    {
+      "family": "spaceGrotesk Fallback",
+      "weight": "400",
+      "display": "auto (default)",
+      "unicodeRange": "full"
+    },
+    {
+      "family": "satoshi",
+      "weight": "400",
+      "display": "swap",
+      "unicodeRange": "full"
+    },
+    {
+      "family": "satoshi",
+      "weight": "500",
+      "display": "swap",
+      "unicodeRange": "full"
+    },
+    {
+      "family": "satoshi",
+      "weight": "700",
+      "display": "swap",
+      "unicodeRange": "full"
+    },
+    {
+      "family": "satoshi Fallback",
+      "weight": "400",
+      "display": "auto (default)",
+      "unicodeRange": "full"
+    },
+    {
+      "family": "display",
+      "weight": "400 800",
+      "display": "swap",
+      "unicodeRange": "full"
+    },
+    {
+      "family": "display Fallback",
+      "weight": "400",
+      "display": "auto (default)",
+      "unicodeRange": "full"
+    },
+    {
+      "family": "serif",
+      "weight": "400",
+      "display": "swap",
+      "unicodeRange": "full"
+    },
+    {
+      "family": "serif",
+      "weight": "400",
+      "display": "swap",
+      "unicodeRange": "full"
+    },
+    {
+      "family": "",
+      "weight": "400",
+      "display": "auto (default)",
+      "unicodeRange": "full"
+    }
+  ]
+}
