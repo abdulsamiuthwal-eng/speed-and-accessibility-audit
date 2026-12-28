@@ -1,0 +1,21 @@
+{
+  "entryUrl": "https://nexlevr.app",
+  "activeOrigin": "https://nexlevr.janeeshp.com",
+  "reportDir": "reports/day-04",
+  "targets": [
+    { "id": "home", "label": "Homepage", "url": "https://nexlevr.janeeshp.com/" },
+    { "id": "proof", "label": "Proof of Work", "url": "https://nexlevr.janeeshp.com/proof" },
+    { "id": "blast", "label": "Blast", "url": "https://nexlevr.janeeshp.com/blast" },
+    { "id": "tasks", "label": "Internship Tasks", "url": "https://nexlevr.janeeshp.com/tasks" },
+    { "id": "rules", "label": "Rules & Certificate", "url": "https://nexlevr.janeeshp.com/rules" }
+  ],
+  "mediaAssets": [
+    "https://nexlevr.janeeshp.com/hero-film-v3.mp4",
+    "https://nexlevr.janeeshp.com/hero-film-v2.mp4",
+    "https://nexlevr.janeeshp.com/hero-film-v2-poster.jpg",
+    "https://nexlevr.janeeshp.com/hero-film-v3-poster.jpg",
+    "https://nexlevr.janeeshp.com/symbol-512.png",
+    "https://nexlevr.janeeshp.com/menu-icon.png?v=2",
+    "https://nexlevr.janeeshp.com/nexlevr-mark.png"
+  ]
+}
