@@ -1,0 +1,714 @@
+{
+  "generatedAt": "2026-12-28T07:14:33.651292+00:00",
+  "activeOrigin": "https://nexlevr.janeeshp.com",
+  "routesAudited": 5,
+  "results": [
+    {
+      "id": "home",
+      "label": "Homepage",
+      "requestedUrl": "https://nexlevr.janeeshp.com/",
+      "finalUrl": "https://nexlevr.janeeshp.com/",
+      "requestCount": 29,
+      "totalBytes": 6496317,
+      "totalKiB": 6344.1,
+      "thirdPartyRequests": 0,
+      "thirdPartyKiB": 0.0,
+      "byType": [
+        {
+          "type": "media",
+          "requests": 1,
+          "bytes": 4964187,
+          "kib": 4847.8,
+          "sharePercent": 76.4
+        },
+        {
+          "type": "script",
+          "requests": 12,
+          "bytes": 914164,
+          "kib": 892.7,
+          "sharePercent": 14.1
+        },
+        {
+          "type": "font",
+          "requests": 8,
+          "bytes": 197508,
+          "kib": 192.9,
+          "sharePercent": 3.0
+        },
+        {
+          "type": "image",
+          "requests": 4,
+          "bytes": 190998,
+          "kib": 186.5,
+          "sharePercent": 2.9
+        },
+        {
+          "type": "stylesheet",
+          "requests": 3,
+          "bytes": 155711,
+          "kib": 152.1,
+          "sharePercent": 2.4
+        },
+        {
+          "type": "document",
+          "requests": 1,
+          "bytes": 73749,
+          "kib": 72.0,
+          "sharePercent": 1.1
+        }
+      ],
+      "topAssets": [
+        {
+          "url": "https://nexlevr.janeeshp.com/hero-film-v3.mp4",
+          "type": "media",
+          "status": 200,
+          "encoding": "none",
+          "kib": 4847.8,
+          "bytes": 4964187,
+          "sizeSource": "content-length"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/1rx4n59ymi-cg.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 221.1,
+          "bytes": 226356,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/3sa87p4ov922q.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 167.8,
+          "bytes": 171811,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/34638ev81mtox.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 167.8,
+          "bytes": 171811,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/3c2w27lzc8qk5.css",
+          "type": "stylesheet",
+          "status": 200,
+          "encoding": "br",
+          "kib": 149.3,
+          "bytes": 152846,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/082obv3v03b-9.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 146.3,
+          "bytes": 149785,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/hero-film-v2-poster.jpg",
+          "type": "image",
+          "status": 200,
+          "encoding": "none",
+          "kib": 81.4,
+          "bytes": 83317,
+          "sizeSource": "content-length"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/",
+          "type": "document",
+          "status": 200,
+          "encoding": "br",
+          "kib": 72.0,
+          "bytes": 73749,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/14mrh2-p_w84d.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 53.4,
+          "bytes": 54646,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/optimized/nexlevr-mark.png.828.webp",
+          "type": "image",
+          "status": 200,
+          "encoding": "none",
+          "kib": 48.7,
+          "bytes": 49902,
+          "sizeSource": "content-length"
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "label": "Proof of Work",
+      "requestedUrl": "https://nexlevr.janeeshp.com/proof",
+      "finalUrl": "https://nexlevr.janeeshp.com/proof",
+      "requestCount": 31,
+      "totalBytes": 1453992,
+      "totalKiB": 1419.9,
+      "thirdPartyRequests": 0,
+      "thirdPartyKiB": 0.0,
+      "byType": [
+        {
+          "type": "script",
+          "requests": 11,
+          "bytes": 747943,
+          "kib": 730.4,
+          "sharePercent": 51.4
+        },
+        {
+          "type": "image",
+          "requests": 7,
+          "bytes": 205525,
+          "kib": 200.7,
+          "sharePercent": 14.1
+        },
+        {
+          "type": "font",
+          "requests": 8,
+          "bytes": 197508,
+          "kib": 192.9,
+          "sharePercent": 13.6
+        },
+        {
+          "type": "stylesheet",
+          "requests": 4,
+          "bytes": 159237,
+          "kib": 155.5,
+          "sharePercent": 11.0
+        },
+        {
+          "type": "document",
+          "requests": 1,
+          "bytes": 143779,
+          "kib": 140.4,
+          "sharePercent": 9.9
+        }
+      ],
+      "topAssets": [
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/1rx4n59ymi-cg.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 221.1,
+          "bytes": 226356,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/3sa87p4ov922q.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 167.8,
+          "bytes": 171811,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/3c2w27lzc8qk5.css",
+          "type": "stylesheet",
+          "status": 200,
+          "encoding": "br",
+          "kib": 149.3,
+          "bytes": 152846,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/082obv3v03b-9.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 146.3,
+          "bytes": 149785,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/proof",
+          "type": "document",
+          "status": 200,
+          "encoding": "br",
+          "kib": 140.4,
+          "bytes": 143779,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/14mrh2-p_w84d.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 53.4,
+          "bytes": 54646,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/optimized/nexlevr-mark.png.828.webp",
+          "type": "image",
+          "status": 200,
+          "encoding": "none",
+          "kib": 48.7,
+          "bytes": 49902,
+          "sizeSource": "content-length"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/media/InterTight-s.p.3fofz6dws3mg0.woff2",
+          "type": "font",
+          "status": 200,
+          "encoding": "none",
+          "kib": 43.9,
+          "bytes": 44916,
+          "sizeSource": "content-length"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/27jktro2p5rq9.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 43.4,
+          "bytes": 44414,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/optimized/mascot.png.384.webp",
+          "type": "image",
+          "status": 200,
+          "encoding": "none",
+          "kib": 38.8,
+          "bytes": 39686,
+          "sizeSource": "content-length"
+        }
+      ]
+    },
+    {
+      "id": "blast",
+      "label": "Blast",
+      "requestedUrl": "https://nexlevr.janeeshp.com/blast",
+      "finalUrl": "https://nexlevr.janeeshp.com/blast",
+      "requestCount": 34,
+      "totalBytes": 1526320,
+      "totalKiB": 1490.5,
+      "thirdPartyRequests": 0,
+      "thirdPartyKiB": 0.0,
+      "byType": [
+        {
+          "type": "script",
+          "requests": 12,
+          "bytes": 905848,
+          "kib": 884.6,
+          "sharePercent": 59.3
+        },
+        {
+          "type": "image",
+          "requests": 10,
+          "bytes": 205699,
+          "kib": 200.9,
+          "sharePercent": 13.5
+        },
+        {
+          "type": "font",
+          "requests": 8,
+          "bytes": 197508,
+          "kib": 192.9,
+          "sharePercent": 12.9
+        },
+        {
+          "type": "stylesheet",
+          "requests": 3,
+          "bytes": 155711,
+          "kib": 152.1,
+          "sharePercent": 10.2
+        },
+        {
+          "type": "document",
+          "requests": 1,
+          "bytes": 61554,
+          "kib": 60.1,
+          "sharePercent": 4.0
+        }
+      ],
+      "topAssets": [
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/1rx4n59ymi-cg.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 221.1,
+          "bytes": 226356,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/3sa87p4ov922q.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 167.8,
+          "bytes": 171811,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/2aucnewjz0-ly.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 167.8,
+          "bytes": 171811,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/3c2w27lzc8qk5.css",
+          "type": "stylesheet",
+          "status": 200,
+          "encoding": "br",
+          "kib": 149.3,
+          "bytes": 152846,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/082obv3v03b-9.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 146.3,
+          "bytes": 149785,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/blast",
+          "type": "document",
+          "status": 200,
+          "encoding": "br",
+          "kib": 60.1,
+          "bytes": 61554,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/14mrh2-p_w84d.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 53.4,
+          "bytes": 54646,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/optimized/nexlevr-mark.png.828.webp",
+          "type": "image",
+          "status": 200,
+          "encoding": "none",
+          "kib": 48.7,
+          "bytes": 49902,
+          "sizeSource": "content-length"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/media/InterTight-s.p.3fofz6dws3mg0.woff2",
+          "type": "font",
+          "status": 200,
+          "encoding": "none",
+          "kib": 43.9,
+          "bytes": 44916,
+          "sizeSource": "content-length"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/27jktro2p5rq9.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 43.4,
+          "bytes": 44414,
+          "sizeSource": "body-fallback"
+        }
+      ]
+    },
+    {
+      "id": "tasks",
+      "label": "Internship Tasks",
+      "requestedUrl": "https://nexlevr.janeeshp.com/tasks",
+      "finalUrl": "https://nexlevr.janeeshp.com/tasks",
+      "requestCount": 68,
+      "totalBytes": 1696574,
+      "totalKiB": 1656.8,
+      "thirdPartyRequests": 41,
+      "thirdPartyKiB": 10.7,
+      "byType": [
+        {
+          "type": "script",
+          "requests": 11,
+          "bytes": 920143,
+          "kib": 898.6,
+          "sharePercent": 54.2
+        },
+        {
+          "type": "document",
+          "requests": 2,
+          "bytes": 304547,
+          "kib": 297.4,
+          "sharePercent": 18.0
+        },
+        {
+          "type": "font",
+          "requests": 8,
+          "bytes": 197508,
+          "kib": 192.9,
+          "sharePercent": 11.6
+        },
+        {
+          "type": "stylesheet",
+          "requests": 3,
+          "bytes": 155711,
+          "kib": 152.1,
+          "sharePercent": 9.2
+        },
+        {
+          "type": "image",
+          "requests": 44,
+          "bytes": 118665,
+          "kib": 115.9,
+          "sharePercent": 7.0
+        }
+      ],
+      "topAssets": [
+        {
+          "url": "https://nexlevr.janeeshp.com/tasks",
+          "type": "document",
+          "status": 200,
+          "encoding": "br",
+          "kib": 297.4,
+          "bytes": 304547,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/1rx4n59ymi-cg.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 221.1,
+          "bytes": 226356,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/2ii3e1072awco.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 193.1,
+          "bytes": 197750,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/3sa87p4ov922q.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 167.8,
+          "bytes": 171811,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/3c2w27lzc8qk5.css",
+          "type": "stylesheet",
+          "status": 200,
+          "encoding": "br",
+          "kib": 149.3,
+          "bytes": 152846,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/082obv3v03b-9.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 146.3,
+          "bytes": 149785,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/14mrh2-p_w84d.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 53.4,
+          "bytes": 54646,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/optimized/nexlevr-mark.png.828.webp",
+          "type": "image",
+          "status": 200,
+          "encoding": "none",
+          "kib": 48.7,
+          "bytes": 49902,
+          "sizeSource": "content-length"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/media/InterTight-s.p.3fofz6dws3mg0.woff2",
+          "type": "font",
+          "status": 200,
+          "encoding": "none",
+          "kib": 43.9,
+          "bytes": 44916,
+          "sizeSource": "content-length"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/27jktro2p5rq9.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 43.4,
+          "bytes": 44414,
+          "sizeSource": "body-fallback"
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "label": "Rules & Certificate",
+      "requestedUrl": "https://nexlevr.janeeshp.com/rules",
+      "finalUrl": "https://nexlevr.janeeshp.com/rules",
+      "requestCount": 29,
+      "totalBytes": 1477206,
+      "totalKiB": 1442.6,
+      "thirdPartyRequests": 1,
+      "thirdPartyKiB": 7.4,
+      "byType": [
+        {
+          "type": "script",
+          "requests": 12,
+          "bytes": 914197,
+          "kib": 892.8,
+          "sharePercent": 61.9
+        },
+        {
+          "type": "font",
+          "requests": 8,
+          "bytes": 197508,
+          "kib": 192.9,
+          "sharePercent": 13.4
+        },
+        {
+          "type": "stylesheet",
+          "requests": 3,
+          "bytes": 155711,
+          "kib": 152.1,
+          "sharePercent": 10.5
+        },
+        {
+          "type": "image",
+          "requests": 5,
+          "bytes": 138756,
+          "kib": 135.5,
+          "sharePercent": 9.4
+        },
+        {
+          "type": "document",
+          "requests": 1,
+          "bytes": 71034,
+          "kib": 69.4,
+          "sharePercent": 4.8
+        }
+      ],
+      "topAssets": [
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/1rx4n59ymi-cg.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 221.1,
+          "bytes": 226356,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/3sa87p4ov922q.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 167.8,
+          "bytes": 171811,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/16ayn7fza_lmo.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 167.8,
+          "bytes": 171811,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/3c2w27lzc8qk5.css",
+          "type": "stylesheet",
+          "status": 200,
+          "encoding": "br",
+          "kib": 149.3,
+          "bytes": 152846,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/082obv3v03b-9.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 146.3,
+          "bytes": 149785,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/rules",
+          "type": "document",
+          "status": 200,
+          "encoding": "br",
+          "kib": 69.4,
+          "bytes": 71034,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/14mrh2-p_w84d.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 53.4,
+          "bytes": 54646,
+          "sizeSource": "body-fallback"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/optimized/nexlevr-mark.png.828.webp",
+          "type": "image",
+          "status": 200,
+          "encoding": "none",
+          "kib": 48.7,
+          "bytes": 49902,
+          "sizeSource": "content-length"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/media/InterTight-s.p.3fofz6dws3mg0.woff2",
+          "type": "font",
+          "status": 200,
+          "encoding": "none",
+          "kib": 43.9,
+          "bytes": 44916,
+          "sizeSource": "content-length"
+        },
+        {
+          "url": "https://nexlevr.janeeshp.com/_next/static/chunks/27jktro2p5rq9.js",
+          "type": "script",
+          "status": 200,
+          "encoding": "br",
+          "kib": 43.4,
+          "bytes": 44414,
+          "sizeSource": "body-fallback"
+        }
+      ]
+    }
+  ]
+}

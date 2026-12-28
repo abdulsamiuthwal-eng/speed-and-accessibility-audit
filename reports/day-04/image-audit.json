@@ -1,0 +1,369 @@
+{
+  "generatedAt": "2026-12-28T07:15:26.386614+00:00",
+  "routesAudited": 5,
+  "totalImagesAcrossRoutes": 189,
+  "totalOversizedAcrossRoutes": 140,
+  "results": [
+    {
+      "id": "home",
+      "label": "Homepage",
+      "url": "https://nexlevr.janeeshp.com/",
+      "totalImages": 10,
+      "formatBreakdown": {
+        "png": 1,
+        "webp": 9
+      },
+      "oversizedCount": 2,
+      "belowFoldEagerCount": 4,
+      "missingExplicitDimsCount": 0,
+      "legacyRasterCount": 1,
+      "topOversized": [
+        {
+          "src": "https://nexlevr.janeeshp.com/optimized/nexlevr-mark.png.828.webp",
+          "ext": "webp",
+          "renderedW": 66,
+          "renderedH": 48,
+          "naturalW": 809,
+          "naturalH": 597,
+          "oversized": true,
+          "belowFold": true,
+          "loading": "eager",
+          "hasExplicitDims": true,
+          "hasSrcset": true,
+          "hasSizes": false
+        },
+        {
+          "src": "https://nexlevr.janeeshp.com/optimized/mascot.png.384.webp",
+          "ext": "webp",
+          "renderedW": 100,
+          "renderedH": 180,
+          "naturalW": 260,
+          "naturalH": 480,
+          "oversized": true,
+          "belowFold": true,
+          "loading": "eager",
+          "hasExplicitDims": true,
+          "hasSrcset": true,
+          "hasSizes": true
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "label": "Proof of Work",
+      "url": "https://nexlevr.janeeshp.com/proof",
+      "totalImages": 138,
+      "formatBreakdown": {
+        "png": 1,
+        "webp": 137
+      },
+      "oversizedCount": 130,
+      "belowFoldEagerCount": 4,
+      "missingExplicitDimsCount": 128,
+      "legacyRasterCount": 1,
+      "topOversized": [
+        {
+          "src": "https://nexlevr.janeeshp.com/optimized/blog/blog-3.png.1080.webp",
+          "ext": "webp",
+          "renderedW": 18,
+          "renderedH": 256,
+          "naturalW": 1080,
+          "naturalH": 608,
+          "oversized": true,
+          "belowFold": false,
+          "loading": "eager(default)",
+          "hasExplicitDims": false,
+          "hasSrcset": false,
+          "hasSizes": false
+        },
+        {
+          "src": "https://nexlevr.janeeshp.com/optimized/blog/blog-3.png.1080.webp",
+          "ext": "webp",
+          "renderedW": 18,
+          "renderedH": 256,
+          "naturalW": 1080,
+          "naturalH": 608,
+          "oversized": true,
+          "belowFold": false,
+          "loading": "eager(default)",
+          "hasExplicitDims": false,
+          "hasSrcset": false,
+          "hasSizes": false
+        },
+        {
+          "src": "https://nexlevr.janeeshp.com/optimized/blog/blog-3.png.1080.webp",
+          "ext": "webp",
+          "renderedW": 20,
+          "renderedH": 256,
+          "naturalW": 1080,
+          "naturalH": 608,
+          "oversized": true,
+          "belowFold": false,
+          "loading": "eager(default)",
+          "hasExplicitDims": false,
+          "hasSrcset": false,
+          "hasSizes": false
+        },
+        {
+          "src": "https://nexlevr.janeeshp.com/optimized/blog/blog-3.png.1080.webp",
+          "ext": "webp",
+          "renderedW": 20,
+          "renderedH": 256,
+          "naturalW": 1080,
+          "naturalH": 608,
+          "oversized": true,
+          "belowFold": false,
+          "loading": "eager(default)",
+          "hasExplicitDims": false,
+          "hasSrcset": false,
+          "hasSizes": false
+        },
+        {
+          "src": "https://nexlevr.janeeshp.com/optimized/blog/blog-3.png.1080.webp",
+          "ext": "webp",
+          "renderedW": 20,
+          "renderedH": 256,
+          "naturalW": 1080,
+          "naturalH": 608,
+          "oversized": true,
+          "belowFold": false,
+          "loading": "eager(default)",
+          "hasExplicitDims": false,
+          "hasSrcset": false,
+          "hasSizes": false
+        },
+        {
+          "src": "https://nexlevr.janeeshp.com/optimized/blog/blog-3.png.1080.webp",
+          "ext": "webp",
+          "renderedW": 20,
+          "renderedH": 256,
+          "naturalW": 1080,
+          "naturalH": 608,
+          "oversized": true,
+          "belowFold": false,
+          "loading": "eager(default)",
+          "hasExplicitDims": false,
+          "hasSrcset": false,
+          "hasSizes": false
+        },
+        {
+          "src": "https://nexlevr.janeeshp.com/optimized/blog/blog-3.png.1080.webp",
+          "ext": "webp",
+          "renderedW": 21,
+          "renderedH": 256,
+          "naturalW": 1080,
+          "naturalH": 608,
+          "oversized": true,
+          "belowFold": false,
+          "loading": "eager(default)",
+          "hasExplicitDims": false,
+          "hasSrcset": false,
+          "hasSizes": false
+        },
+        {
+          "src": "https://nexlevr.janeeshp.com/optimized/blog/blog-3.png.1080.webp",
+          "ext": "webp",
+          "renderedW": 21,
+          "renderedH": 256,
+          "naturalW": 1080,
+          "naturalH": 608,
+          "oversized": true,
+          "belowFold": false,
+          "loading": "eager(default)",
+          "hasExplicitDims": false,
+          "hasSrcset": false,
+          "hasSizes": false
+        },
+        {
+          "src": "https://nexlevr.janeeshp.com/optimized/blog/blog-3.png.1080.webp",
+          "ext": "webp",
+          "renderedW": 50,
+          "renderedH": 255,
+          "naturalW": 1080,
+          "naturalH": 608,
+          "oversized": true,
+          "belowFold": false,
+          "loading": "eager(default)",
+          "hasExplicitDims": false,
+          "hasSrcset": false,
+          "hasSizes": false
+        },
+        {
+          "src": "https://nexlevr.janeeshp.com/optimized/blog/blog-3.png.1080.webp",
+          "ext": "webp",
+          "renderedW": 50,
+          "renderedH": 255,
+          "naturalW": 1080,
+          "naturalH": 608,
+          "oversized": true,
+          "belowFold": false,
+          "loading": "eager(default)",
+          "hasExplicitDims": false,
+          "hasSrcset": false,
+          "hasSizes": false
+        }
+      ]
+    },
+    {
+      "id": "blast",
+      "label": "Blast",
+      "url": "https://nexlevr.janeeshp.com/blast",
+      "totalImages": 17,
+      "formatBreakdown": {
+        "png": 1,
+        "webp": 16
+      },
+      "oversizedCount": 2,
+      "belowFoldEagerCount": 4,
+      "missingExplicitDimsCount": 0,
+      "legacyRasterCount": 1,
+      "topOversized": [
+        {
+          "src": "https://nexlevr.janeeshp.com/optimized/nexlevr-mark.png.828.webp",
+          "ext": "webp",
+          "renderedW": 66,
+          "renderedH": 48,
+          "naturalW": 809,
+          "naturalH": 597,
+          "oversized": true,
+          "belowFold": true,
+          "loading": "eager",
+          "hasExplicitDims": true,
+          "hasSrcset": true,
+          "hasSizes": false
+        },
+        {
+          "src": "https://nexlevr.janeeshp.com/optimized/mascot.png.384.webp",
+          "ext": "webp",
+          "renderedW": 97,
+          "renderedH": 179,
+          "naturalW": 260,
+          "naturalH": 480,
+          "oversized": true,
+          "belowFold": true,
+          "loading": "eager",
+          "hasExplicitDims": true,
+          "hasSrcset": true,
+          "hasSizes": true
+        }
+      ]
+    },
+    {
+      "id": "tasks",
+      "label": "Internship Tasks",
+      "url": "https://nexlevr.janeeshp.com/tasks",
+      "totalImages": 11,
+      "formatBreakdown": {
+        "png": 1,
+        "webp": 10
+      },
+      "oversizedCount": 2,
+      "belowFoldEagerCount": 4,
+      "missingExplicitDimsCount": 0,
+      "legacyRasterCount": 1,
+      "topOversized": [
+        {
+          "src": "https://nexlevr.janeeshp.com/optimized/nexlevr-mark.png.828.webp",
+          "ext": "webp",
+          "renderedW": 66,
+          "renderedH": 48,
+          "naturalW": 809,
+          "naturalH": 597,
+          "oversized": true,
+          "belowFold": true,
+          "loading": "eager",
+          "hasExplicitDims": true,
+          "hasSrcset": true,
+          "hasSizes": false
+        },
+        {
+          "src": "https://nexlevr.janeeshp.com/optimized/mascot.png.384.webp",
+          "ext": "webp",
+          "renderedW": 97,
+          "renderedH": 179,
+          "naturalW": 260,
+          "naturalH": 480,
+          "oversized": true,
+          "belowFold": true,
+          "loading": "eager",
+          "hasExplicitDims": true,
+          "hasSrcset": true,
+          "hasSizes": true
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "label": "Rules & Certificate",
+      "url": "https://nexlevr.janeeshp.com/rules",
+      "totalImages": 13,
+      "formatBreakdown": {
+        "png": 1,
+        "webp": 11,
+        "jpeg": 1
+      },
+      "oversizedCount": 4,
+      "belowFoldEagerCount": 5,
+      "missingExplicitDimsCount": 1,
+      "legacyRasterCount": 2,
+      "topOversized": [
+        {
+          "src": "https://nexlevr.janeeshp.com/optimized/GooglePay_QR.png.1080.webp",
+          "ext": "webp",
+          "renderedW": 352,
+          "renderedH": 390,
+          "naturalW": 1059,
+          "naturalH": 1172,
+          "oversized": true,
+          "belowFold": true,
+          "loading": "lazy",
+          "hasExplicitDims": true,
+          "hasSrcset": true,
+          "hasSizes": false
+        },
+        {
+          "src": "https://nexlevr.janeeshp.com/optimized/nexlevr-mark.png.828.webp",
+          "ext": "webp",
+          "renderedW": 66,
+          "renderedH": 48,
+          "naturalW": 809,
+          "naturalH": 597,
+          "oversized": true,
+          "belowFold": true,
+          "loading": "eager",
+          "hasExplicitDims": true,
+          "hasSrcset": true,
+          "hasSizes": false
+        },
+        {
+          "src": "https://nexlevr.janeeshp.com/optimized/mascot.png.384.webp",
+          "ext": "webp",
+          "renderedW": 79,
+          "renderedH": 146,
+          "naturalW": 260,
+          "naturalH": 480,
+          "oversized": true,
+          "belowFold": false,
+          "loading": "eager",
+          "hasExplicitDims": true,
+          "hasSrcset": true,
+          "hasSizes": true
+        },
+        {
+          "src": "https://nexlevr.janeeshp.com/optimized/mascot.png.384.webp",
+          "ext": "webp",
+          "renderedW": 97,
+          "renderedH": 179,
+          "naturalW": 260,
+          "naturalH": 480,
+          "oversized": true,
+          "belowFold": true,
+          "loading": "eager",
+          "hasExplicitDims": true,
+          "hasSrcset": true,
+          "hasSizes": true
+        }
+      ]
+    }
+  ]
+}
