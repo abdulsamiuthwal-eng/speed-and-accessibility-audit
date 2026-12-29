@@ -1,0 +1,45 @@
+{
+  "generatedAt": "2026-12-29T13:13:05Z",
+  "budgets": {
+    "heroVideoMaxKiB": 1500,
+    "maxPreloadedFonts": 3,
+    "maxOversizedImagesRatio": 0.05,
+    "maxMissingImageDimensions": 0,
+    "minContrastNormalText": 4.5,
+    "minContrastLargeText": 3.0,
+    "minTargetSizePx": 24,
+    "minFocusOutlinePx": 2
+  },
+  "results": {
+    "baseline": {
+      "preloadFonts": 8,
+      "totalImages": 4,
+      "missingDims": 4,
+      "lazyImgs": 0,
+      "skipLink": false,
+      "unlabeledNavs": 1,
+      "unnamedButtons": 1,
+      "unnamedSvgs": 1,
+      "smallTargets": 6,
+      "videoPreload": "auto",
+      "videoControls": false,
+      "reducedHandled": "false",
+      "focusOutlineWidth": 1
+    },
+    "fixed": {
+      "preloadFonts": 2,
+      "totalImages": 4,
+      "missingDims": 0,
+      "lazyImgs": 4,
+      "skipLink": true,
+      "unlabeledNavs": 0,
+      "unnamedButtons": 0,
+      "unnamedSvgs": 0,
+      "smallTargets": 1,
+      "videoPreload": "none",
+      "videoControls": true,
+      "reducedHandled": "true",
+      "focusOutlineWidth": 2
+    }
+  }
+}
