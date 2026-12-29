@@ -88,7 +88,7 @@ npm run audit:day4
 | **Day 2** | Deep dive into Core Web Vitals (LCP, TBT, CLS, render-blocking assets) | Done |
 | **Day 3** | Full accessibility sweep (WCAG 2.1 AA, contrast, ARIA, keyboard nav) | Done |
 | **Day 4** | Multi-route crawl & image/font/bundle payload audit | Done |
-| **Day 5** | Create fixes branch + local reproducible harness matching top findings | Pending |
+| **Day 5** | Create fixes branch + local reproducible harness matching top findings | Done |
 | **Day 6** | Performance fixes (images, caching, critical rendering path, scripts) | Pending |
 | **Day 7** | Accessibility fixes (semantics, focus traps, labels, color contrast) | Pending |
 | **Day 8** | Re-run Lighthouse & accessibility checks; verify measurable gains | Pending |
