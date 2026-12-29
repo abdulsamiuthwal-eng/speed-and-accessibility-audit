@@ -27,7 +27,9 @@
     "audit:d4:fonts": "python scripts/audit-fonts.py",
     "audit:d4:images": "python scripts/audit-images.py",
     "audit:d4:bundles": "python scripts/audit-bundle-caching.py",
-    "audit:day4": "npm run audit:d4:payload && npm run audit:d4:media && npm run audit:d4:fonts && npm run audit:d4:images && npm run audit:d4:bundles && node scripts/generate-day04-summary.mjs"
+    "audit:day4": "npm run audit:d4:payload && npm run audit:d4:media && npm run audit:d4:fonts && npm run audit:d4:images && npm run audit:d4:bundles && node scripts/generate-day04-summary.mjs",
+    "harness:serve": "node scripts/serve-harness.mjs",
+    "harness:verify": "python scripts/verify-harness.py"
   },
   "author": "Abdul Sami <abdulsamiuthwal@gmail.com>",
   "license": "MIT"
