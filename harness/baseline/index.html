@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NexLevr Harness — Baseline (Pre-Fix)</title>
+  <!-- Reproduces PERF-06: 8 full-range font preloads -->
+  <link rel="preload" as="font" type="font/woff2" href="/assets/font-1.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/font-2.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/font-3.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/font-4.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/font-5.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/font-6.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/font-7.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="/assets/font-8.woff2" crossorigin />
+  <link rel="stylesheet" href="/baseline/styles.css" />
+</head>
+<body>
+  <!-- Reproduces A11Y-05: no skip link, unlabeled secondary nav -->
+  <header class="site-header">
+    <nav aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#proof">Proof</a>
+      <a href="#tasks">Tasks</a>
+    </nav>
+    <nav>
+      <button type="button" class="icon-btn">
+        <!-- Reproduces A11Y-02: unnamed icon-only button -->
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <h1 class="hero-title">
+        Turn ambition into <span class="accent-bad">business advantage.</span>
+      </h1>
+      <p class="hero-subtitle">Strategy, design and engineering under one roof.</p>
+      <!-- Reproduces PERF-02 & A11Y-03: autoplay video without controls or reduced-motion guard -->
+      <video id="hero-video" src="/assets/hero-film-v3.mp4" autoplay loop muted playsinline preload="auto"></video>
+      <!-- Reproduces A11Y-02: unnamed SVG >= 24px -->
+      <svg width="32" height="32" viewBox="0 0 32 32" role="img">
+        <rect x="4" y="4" width="24" height="24" rx="6" fill="#e11d48"></rect>
+      </svg>
+    </section>
+
+    <section id="proof" class="proof-strip">
+      <!-- Reproduces PERF-05: missing width/height & eager loading -->
+      <img src="/assets/proof-1.svg" alt="Proof sample 1" />
+      <img src="/assets/proof-2.svg" alt="Proof sample 2" />
+      <img src="/assets/proof-3.svg" alt="Proof sample 3" />
+      <img src="/assets/proof-4.svg" alt="Proof sample 4" />
+    </section>
+
+    <section id="tasks" class="tasks">
+      <a class="small-target" href="#proof">public intern directory</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <!-- Reproduces A11Y-06: sub-24px interactive targets -->
+    <a class="small-target" href="#top">Back to top</a>
+    <a class="small-target" href="#cookies">Cookie policy</a>
+  </footer>
+
+  <script src="/baseline/app.js"></script>
+</body>
+</html>
