@@ -52,4 +52,7 @@ export function HeroVideo() {
 # Target <= 1.5 MiB MP4 + <= 1.0 MiB WebM (720p, stripped audio)
 ffmpeg -i hero-film-v3.mp4 -an -vf "scale=1280:-2" -c:v libx264 -crf 28 -movflags +faststart hero-film-v3-720p.mp4
 ffmpeg -i hero-film-v3.mp4 -an -vf "scale=1280:-2" -c:v libvpx-vp9 -crf 34 -b:v 0 hero-film-v3.webm
+
+# Generate matching poster frame so /hero-film-v3-poster.webp never 404s
+ffmpeg -i hero-film-v3.mp4 -ss 00:00:01 -vframes 1 -vf "scale=1280:-2" -c:v libwebp -q:v 80 hero-film-v3-poster.webp
 ```
