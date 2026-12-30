@@ -1,0 +1,50 @@
+{
+  "generatedAt": "2026-12-30T09:27:31Z",
+  "budgets": {
+    "maxLongTasks": 0,
+    "maxBlockingMs": 50,
+    "maxPreloadedFonts": 2,
+    "maxRenderBlockingStylesheets": 0,
+    "maxMissingImageDimensions": 0,
+    "minCacheMaxAgeSeconds": 31536000,
+    "requireCspReportOnly": true,
+    "requireCompression": true,
+    "maxInitialHtmlBytes": 8192
+  },
+  "results": {
+    "baseline": {
+      "preloadFonts": 8,
+      "renderBlockingStylesheets": 1,
+      "totalImages": 4,
+      "missingDims": 4,
+      "lazyImgs": 0,
+      "videoPreload": "auto",
+      "deferredScripts": 0,
+      "longTaskCount": 0,
+      "maxLongTaskMs": 0,
+      "totalBlockingMs": 0,
+      "domContentLoadedMs": 1093.3,
+      "loadMs": 1099.8,
+      "htmlDecodedBytes": 3265,
+      "contentEncoding": "none",
+      "cspReportOnly": false
+    },
+    "fixed": {
+      "preloadFonts": 2,
+      "renderBlockingStylesheets": 0,
+      "totalImages": 4,
+      "missingDims": 0,
+      "lazyImgs": 4,
+      "videoPreload": "none",
+      "deferredScripts": 1,
+      "longTaskCount": 0,
+      "maxLongTaskMs": 0,
+      "totalBlockingMs": 0,
+      "domContentLoadedMs": 36.8,
+      "loadMs": 96,
+      "htmlDecodedBytes": 4216,
+      "contentEncoding": "gzip",
+      "cspReportOnly": true
+    }
+  }
+}
