@@ -89,7 +89,7 @@ npm run audit:day4
 | **Day 3** | Full accessibility sweep (WCAG 2.1 AA, contrast, ARIA, keyboard nav) | Done |
 | **Day 4** | Multi-route crawl & image/font/bundle payload audit | Done |
 | **Day 5** | Create fixes branch + local reproducible harness matching top findings | Done |
-| **Day 6** | Performance fixes (images, caching, critical rendering path, scripts) | Pending |
+| **Day 6** | Performance fixes (images, caching, critical rendering path, scripts) | Done |
 | **Day 7** | Accessibility fixes (semantics, focus traps, labels, color contrast) | Pending |
 | **Day 8** | Re-run Lighthouse & accessibility checks; verify measurable gains | Pending |
 | **Day 9** | Final before-and-after write-up & drop-in PR patch guide | Pending |
