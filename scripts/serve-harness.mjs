@@ -1,6 +1,7 @@
 import http from "node:http";
 import fs from "node:fs";
 import path from "node:path";
+import zlib from "node:zlib";
 import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -23,6 +24,7 @@ const MIME = {
 };
 
 const SVG_PLACEHOLDER = `<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="608" viewBox="0 0 1080 608"><rect width="1080" height="608" fill="#cbd5e1"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#334155" font-size="36" font-family="sans-serif">Proof Fixture</text></svg>`;
+const SVG_PLACEHOLDER_SM = `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="160" viewBox="0 0 24 160"><rect width="24" height="160" fill="#cbd5e1"/></svg>`;
 
 const server = http.createServer((req, res) => {
   const urlPath = (req.url || "/").split("?")[0];
@@ -34,6 +36,14 @@ const server = http.createServer((req, res) => {
   }
 
   // Synthetic assets for deterministic offline verification.
+  if (urlPath.startsWith("/assets/proof-") && urlPath.endsWith("-sm.svg")) {
+    res.writeHead(200, {
+      "content-type": "image/svg+xml",
+      "cache-control": "public, max-age=31536000, immutable",
+    });
+    res.end(SVG_PLACEHOLDER_SM);
+    return;
+  }
   if (urlPath.startsWith("/assets/proof-") && urlPath.endsWith(".svg")) {
     res.writeHead(200, {
       "content-type": "image/svg+xml",
@@ -79,8 +89,18 @@ const server = http.createServer((req, res) => {
     headers["content-security-policy-report-only"] =
       "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'";
   }
+  const body = fs.readFileSync(filePath);
+  const acceptEncoding = req.headers["accept-encoding"] || "";
+  if (urlPath.startsWith("/fixed/") && acceptEncoding.includes("gzip") && /\.(html|css|js|svg)$/.test(normalized)) {
+    headers["content-encoding"] = "gzip";
+    headers["vary"] = "Accept-Encoding";
+    const compressed = zlib.gzipSync(body);
+    res.writeHead(200, headers);
+    res.end(compressed);
+    return;
+  }
   res.writeHead(200, headers);
-  fs.createReadStream(filePath).pipe(res);
+  res.end(body);
 });
 
 server.listen(port, host, () => {

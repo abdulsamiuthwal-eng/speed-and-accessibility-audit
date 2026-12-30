@@ -1,0 +1,66 @@
+{
+  "generatedAt": "2026-12-30T09:27:28.000Z",
+  "port": 4174,
+  "checks": [
+    {
+      "path": "/baseline/",
+      "status": 200,
+      "transferBytes": 3265,
+      "contentEncoding": "none",
+      "vary": "none",
+      "cacheControl": "none",
+      "cspReportOnly": false,
+      "xContentTypeOptions": "nosniff"
+    },
+    {
+      "path": "/fixed/",
+      "status": 200,
+      "transferBytes": 1704,
+      "contentEncoding": "gzip",
+      "vary": "Accept-Encoding",
+      "cacheControl": "none",
+      "cspReportOnly": true,
+      "xContentTypeOptions": "nosniff"
+    },
+    {
+      "path": "/fixed/",
+      "status": 200,
+      "transferBytes": 4216,
+      "contentEncoding": "none",
+      "vary": "none",
+      "cacheControl": "none",
+      "cspReportOnly": true,
+      "xContentTypeOptions": "nosniff"
+    },
+    {
+      "path": "/fixed/app.js",
+      "status": 200,
+      "transferBytes": 637,
+      "contentEncoding": "gzip",
+      "vary": "Accept-Encoding",
+      "cacheControl": "none",
+      "cspReportOnly": true,
+      "xContentTypeOptions": "nosniff"
+    },
+    {
+      "path": "/assets/proof-1-sm.svg",
+      "status": 200,
+      "transferBytes": 137,
+      "contentEncoding": "none",
+      "vary": "none",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "cspReportOnly": false,
+      "xContentTypeOptions": "none"
+    },
+    {
+      "path": "/assets/font-1.woff2",
+      "status": 204,
+      "transferBytes": 0,
+      "contentEncoding": "none",
+      "vary": "none",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "cspReportOnly": false,
+      "xContentTypeOptions": "none"
+    }
+  ]
+}
