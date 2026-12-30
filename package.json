@@ -29,7 +29,10 @@
     "audit:d4:bundles": "python scripts/audit-bundle-caching.py",
     "audit:day4": "npm run audit:d4:payload && npm run audit:d4:media && npm run audit:d4:fonts && npm run audit:d4:images && npm run audit:d4:bundles && node scripts/generate-day04-summary.mjs",
     "harness:serve": "node scripts/serve-harness.mjs",
-    "harness:verify": "python scripts/verify-harness.py"
+    "harness:verify": "python scripts/verify-harness.py",
+    "perf:measure": "python scripts/measure-perf-harness.py",
+    "perf:budgets": "node scripts/check-perf-budgets.mjs",
+    "perf:lighthouse": "node scripts/run-harness-lighthouse.mjs"
   },
   "author": "Abdul Sami <abdulsamiuthwal@gmail.com>",
   "license": "MIT"
