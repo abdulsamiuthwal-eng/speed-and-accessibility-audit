@@ -1,16 +1,41 @@
 // Lightweight deferred bootstrap: zero main-thread long tasks (PERF-01, PERF-03, A11Y-03).
 (() => {
   const video = document.getElementById("hero-video");
+  const toggleBtn = document.getElementById("video-toggle");
+  const motionStatus = document.getElementById("motion-status");
   if (video) {
     const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const updateUi = (isPaused, reason) => {
+      if (toggleBtn) {
+        toggleBtn.setAttribute("aria-pressed", String(isPaused));
+        toggleBtn.textContent = isPaused ? "Play showcase video" : "Pause showcase video";
+      }
+      if (motionStatus) {
+        motionStatus.textContent = reason;
+      }
+    };
     const syncMotion = () => {
       video.dataset.reducedMotionHandled = "true";
       if (mq.matches) {
         video.pause();
         video.removeAttribute("autoplay");
+        updateUi(true, "Video paused automatically for prefers-reduced-motion.");
+      } else {
+        updateUi(video.paused, "");
       }
     };
     syncMotion();
+    if (toggleBtn) {
+      toggleBtn.addEventListener("click", () => {
+        if (video.paused) {
+          video.play().catch(() => {});
+          updateUi(false, "Showcase video playing.");
+        } else {
+          video.pause();
+          updateUi(true, "Showcase video paused.");
+        }
+      });
+    }
     if (typeof mq.addEventListener === "function") {
       mq.addEventListener("change", syncMotion);
     }
