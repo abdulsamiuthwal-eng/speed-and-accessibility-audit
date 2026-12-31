@@ -37,8 +37,9 @@ def sweep_keyboard(page, url: str) -> dict:
     stops = []
     seen = set()
     trap_detected = False
+    consecutive_video = 0
 
-    for step in range(25):
+    for step in range(30):
         page.keyboard.press("Tab")
         info = page.evaluate(
             """() => {
@@ -57,9 +58,18 @@ def sweep_keyboard(page, url: str) -> dict:
         if not info:
             break
         key = f"{info['tag']}|{info['text']}|{info['href']}"
-        if step > 1 and stops and key == f"{stops[-1]['tag']}|{stops[-1]['text']}|{stops[-1]['href']}":
-            trap_detected = True
-            break
+        if info["tag"] == "video":
+            consecutive_video += 1
+            if consecutive_video > 8:
+                trap_detected = True
+                break
+            if key in seen:
+                continue
+        else:
+            consecutive_video = 0
+            if step > 1 and stops and key == f"{stops[-1]['tag']}|{stops[-1]['text']}|{stops[-1]['href']}":
+                trap_detected = True
+                break
         if key in seen and step > 3:
             break
         seen.add(key)
