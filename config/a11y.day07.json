@@ -1,0 +1,21 @@
+{
+  "day": 7,
+  "description": "WCAG 2.1 AA accessibility budgets for Day 7 local harness verification (A11Y-02..A11Y-07).",
+  "budgets": {
+    "minContrastNormalText": 4.5,
+    "minContrastLargeText": 3.0,
+    "minTargetSizePx": 24,
+    "maxSmallTargets": 0,
+    "minFocusOutlinePx": 2.0,
+    "requireSkipLink": true,
+    "requireKeyboardNoTrap": true,
+    "maxUnnamedControls": 0,
+    "maxUnnamedSvgs": 0,
+    "maxUnlabeledNavs": 0,
+    "requireReducedMotionVideoPaused": true
+  },
+  "routes": {
+    "baseline": "/baseline/",
+    "fixed": "/fixed/"
+  }
+}
