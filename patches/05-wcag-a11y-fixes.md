@@ -40,8 +40,19 @@
 }
 
 /* A11Y-07: visible high-contrast keyboard focus ring */
-:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+:where(a, button, input, select, textarea, [tabindex]):focus-visible,
+main:focus {
   outline: 2px solid var(--accent-heading-light);
   outline-offset: 2px;
 }
+```
+
+## Landmark & Skip-Link HTML Example (`A11Y-05`)
+```html
+<a class="skip-link inline-target" href="#main">Skip to main content</a>
+<header>
+  <nav aria-label="Primary">...</nav>
+  <nav aria-label="Utilities">...</nav>
+</header>
+<main id="main" tabindex="-1">...</main>
 ```
