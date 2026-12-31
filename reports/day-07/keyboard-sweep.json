@@ -1,0 +1,133 @@
+{
+  "generatedAt": "2026-12-31T14:14:48Z",
+  "results": {
+    "baseline": {
+      "tabStopsReached": 7,
+      "firstStopIsSkipLink": false,
+      "minFocusOutlinePx": 1,
+      "trapDetected": false,
+      "stops": [
+        {
+          "tag": "a",
+          "text": "Work",
+          "href": "#work",
+          "outlineWidthPx": 1,
+          "outlineStyle": "auto"
+        },
+        {
+          "tag": "a",
+          "text": "Proof",
+          "href": "#proof",
+          "outlineWidthPx": 1,
+          "outlineStyle": "auto"
+        },
+        {
+          "tag": "a",
+          "text": "Tasks",
+          "href": "#tasks",
+          "outlineWidthPx": 1,
+          "outlineStyle": "auto"
+        },
+        {
+          "tag": "button",
+          "text": "",
+          "href": "",
+          "outlineWidthPx": 1,
+          "outlineStyle": "auto"
+        },
+        {
+          "tag": "a",
+          "text": "public intern directory",
+          "href": "#proof",
+          "outlineWidthPx": 1,
+          "outlineStyle": "auto"
+        },
+        {
+          "tag": "a",
+          "text": "Back to top",
+          "href": "#top",
+          "outlineWidthPx": 1,
+          "outlineStyle": "auto"
+        },
+        {
+          "tag": "a",
+          "text": "Cookie policy",
+          "href": "#cookies",
+          "outlineWidthPx": 1,
+          "outlineStyle": "auto"
+        }
+      ]
+    },
+    "fixed": {
+      "tabStopsReached": 9,
+      "firstStopIsSkipLink": true,
+      "minFocusOutlinePx": 2,
+      "trapDetected": false,
+      "stops": [
+        {
+          "tag": "a",
+          "text": "Skip to main content",
+          "href": "#main",
+          "outlineWidthPx": 2,
+          "outlineStyle": "solid"
+        },
+        {
+          "tag": "a",
+          "text": "Work",
+          "href": "#work",
+          "outlineWidthPx": 2,
+          "outlineStyle": "solid"
+        },
+        {
+          "tag": "a",
+          "text": "Proof",
+          "href": "#proof",
+          "outlineWidthPx": 2,
+          "outlineStyle": "solid"
+        },
+        {
+          "tag": "a",
+          "text": "Tasks",
+          "href": "#tasks",
+          "outlineWidthPx": 2,
+          "outlineStyle": "solid"
+        },
+        {
+          "tag": "button",
+          "text": "Search site",
+          "href": "",
+          "outlineWidthPx": 2,
+          "outlineStyle": "solid"
+        },
+        {
+          "tag": "video",
+          "text": "NexLevr product showcase film",
+          "href": "",
+          "outlineWidthPx": 2,
+          "outlineStyle": "solid"
+        },
+        {
+          "tag": "button",
+          "text": "Play showcase video",
+          "href": "",
+          "outlineWidthPx": 2,
+          "outlineStyle": "solid"
+        },
+        {
+          "tag": "a",
+          "text": "Back to top",
+          "href": "#top",
+          "outlineWidthPx": 2,
+          "outlineStyle": "solid"
+        },
+        {
+          "tag": "a",
+          "text": "Cookie policy",
+          "href": "#cookies",
+          "outlineWidthPx": 2,
+          "outlineStyle": "solid"
+        }
+      ]
+    }
+  }
+}
