@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2026-12-31T14:14:45Z",
+  "budgets": {
+    "minContrastNormalText": 4.5,
+    "minContrastLargeText": 3.0,
+    "minTargetSizePx": 24,
+    "maxSmallTargets": 0,
+    "minFocusOutlinePx": 2.0,
+    "requireSkipLink": true,
+    "requireKeyboardNoTrap": true,
+    "maxUnnamedControls": 0,
+    "maxUnnamedSvgs": 0,
+    "maxUnlabeledNavs": 0,
+    "requireReducedMotionVideoPaused": true
+  },
+  "results": {
+    "baseline": {
+      "accentText": "business advantage.",
+      "accentColor": "rgb(244, 63, 94)",
+      "accentFontSizePx": 54,
+      "accentContrast": 3.67,
+      "subtitleText": "Strategy, design and engineering under one roof.",
+      "subtitleColor": "rgba(17, 24, 39, 0.56)",
+      "subtitleFontSizePx": 12,
+      "subtitleContrast": 4.09
+    },
+    "fixed": {
+      "accentText": "business advantage.",
+      "accentColor": "rgb(190, 18, 60)",
+      "accentFontSizePx": 54,
+      "accentContrast": 6.29,
+      "subtitleText": "Strategy, design and engineering under one roof.",
+      "subtitleColor": "rgba(17, 24, 39, 0.72)",
+      "subtitleFontSizePx": 14,
+      "subtitleContrast": 7.06
+    }
+  }
+}

@@ -26,23 +26,28 @@ export function HeroVideo() {
   }, []);
 
   return (
-    <video
-      ref={videoRef}
-      poster="/hero-film-v3-poster.webp"
-      preload={reducedMotion ? "none" : "metadata"}
-      autoPlay={!reducedMotion}
-      muted
-      loop={!reducedMotion}
-      playsInline
-      controls
-      width={1280}
-      height={720}
-      aria-label="NexLevr product showcase film"
-    >
-      <source src="/hero-film-v3.av1.mp4" type='video/mp4; codecs="av01.0.05M.08"' />
-      <source src="/hero-film-v3.webm" type="video/webm" />
-      <source src="/hero-film-v3-720p.mp4" type="video/mp4" />
-    </video>
+    <div className="space-y-2">
+      <video
+        ref={videoRef}
+        poster="/hero-film-v3-poster.webp"
+        preload={reducedMotion ? "none" : "metadata"}
+        autoPlay={!reducedMotion}
+        muted
+        loop={!reducedMotion}
+        playsInline
+        controls
+        width={1280}
+        height={720}
+        aria-label="NexLevr product showcase film"
+      >
+        <source src="/hero-film-v3.av1.mp4" type='video/mp4; codecs="av01.0.05M.08"' />
+        <source src="/hero-film-v3.webm" type="video/webm" />
+        <source src="/hero-film-v3-720p.mp4" type="video/mp4" />
+      </video>
+      <span role="status" aria-live="polite" className="sr-only">
+        {reducedMotion ? "Showcase video paused for reduced motion." : ""}
+      </span>
+    </div>
   );
 }
 ```

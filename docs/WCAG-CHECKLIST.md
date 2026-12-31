@@ -18,3 +18,6 @@ Status evaluated across 5 live routes (`/`, `/proof`, `/blast`, `/tasks`, `/rule
 | `2.5.8` Target Size (Minimum `24x24px`) | AA (2.2) | **Needs Fix** | `Back to top` (`96x21px`) & `Cookie policy` (`100x19px`) on all 5 routes; `public intern directory` (`193x23px`) on `/proof` |
 | `3.1.1` Language of Page | A | Pass | `<html lang="en">` verified across all 5 routes |
 | `4.1.2` Name, Role, Value | A | **Needs Fix** | `1` unnamed visible control on `/proof` and `1` unnamed visible control on `/tasks` |
+
+## Day 7 Local Harness Verification (`harness/fixed/`)
+All 6 live failure areas (`A11Y-02`..`A11Y-07`) are resolved and verified `10 / 10 PASS` in `reports/day-07/summary.md` (`6.29:1` accent contrast, `7.06:1` subtitle contrast, `2px` focus rings, skip link first Tab stop, `0` traps, `0` sub-24px targets, `0` unnamed controls/SVGs/navs, reduced-motion video pause + visible Play/Pause toggle).

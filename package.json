@@ -32,7 +32,12 @@
     "harness:verify": "python scripts/verify-harness.py",
     "perf:measure": "python scripts/measure-perf-harness.py",
     "perf:budgets": "node scripts/check-perf-budgets.mjs",
-    "perf:lighthouse": "node scripts/run-harness-lighthouse.mjs"
+    "perf:lighthouse": "node scripts/run-harness-lighthouse.mjs",
+    "a11y:contrast": "python scripts/verify-a11y-contrast.py",
+    "a11y:keyboard": "python scripts/verify-a11y-keyboard.py",
+    "a11y:motion": "python scripts/verify-a11y-motion.py",
+    "a11y:budgets": "node scripts/check-a11y-budgets.mjs",
+    "a11y:day7": "npm run a11y:contrast && npm run a11y:keyboard && npm run a11y:motion && node scripts/generate-day07-summary.mjs && npm run a11y:budgets"
   },
   "author": "Abdul Sami <abdulsamiuthwal@gmail.com>",
   "license": "MIT"

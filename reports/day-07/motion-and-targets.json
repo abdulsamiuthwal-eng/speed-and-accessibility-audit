@@ -1,0 +1,27 @@
+{
+  "generatedAt": "2026-12-31T14:14:50Z",
+  "results": {
+    "baseline": {
+      "videoPausedUnderReducedMotion": true,
+      "videoHasAutoplayAttr": true,
+      "videoHasControlsAttr": false,
+      "videoReducedMotionHandled": false,
+      "hasVisibleVideoToggle": false,
+      "unlabeledNavs": 1,
+      "unnamedControls": 1,
+      "unnamedSvgs": 1,
+      "smallTargets": 6
+    },
+    "fixed": {
+      "videoPausedUnderReducedMotion": true,
+      "videoHasAutoplayAttr": false,
+      "videoHasControlsAttr": true,
+      "videoReducedMotionHandled": true,
+      "hasVisibleVideoToggle": true,
+      "unlabeledNavs": 0,
+      "unnamedControls": 0,
+      "unnamedSvgs": 0,
+      "smallTargets": 0
+    }
+  }
+}
