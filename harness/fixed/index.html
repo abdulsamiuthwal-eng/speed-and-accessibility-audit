@@ -45,11 +45,17 @@
     </nav>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="hero">
       <h1 class="hero-title">Turn ambition into <span class="accent">business advantage.</span></h1>
       <p class="hero-subtitle">Strategy, design and engineering under one roof.</p>
-      <video id="hero-video" src="/assets/hero-film-v3.mp4" muted playsinline controls preload="none" width="720" height="405" aria-label="NexLevr product showcase film"></video>
+      <div class="video-wrap">
+        <video id="hero-video" src="/assets/hero-film-v3.mp4" muted playsinline controls preload="none" width="720" height="405" aria-label="NexLevr product showcase film"></video>
+        <div class="video-controls">
+          <button type="button" id="video-toggle" class="target video-toggle" aria-pressed="false" aria-controls="hero-video">Pause showcase video</button>
+          <span id="motion-status" class="motion-status" role="status" aria-live="polite"></span>
+        </div>
+      </div>
       <svg width="32" height="32" viewBox="0 0 32 32" role="img" aria-label="NexLevr emblem">
         <rect x="4" y="4" width="24" height="24" rx="6" fill="#be123c"></rect>
       </svg>
