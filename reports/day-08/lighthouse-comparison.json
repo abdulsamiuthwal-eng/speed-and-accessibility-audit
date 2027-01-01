@@ -1,0 +1,81 @@
+{
+  "generatedAt": "2027-01-01T09:16:31.415Z",
+  "results": {
+    "desktop": {
+      "baseline": {
+        "label": "baseline",
+        "preset": "desktop",
+        "lighthouseVersion": "13.9.1",
+        "scores": {
+          "performance": 100,
+          "accessibility": 88,
+          "bestPractices": 96,
+          "seo": 100
+        },
+        "metrics": {
+          "fcpMs": 210.6,
+          "lcpMs": 210.6,
+          "tbtMs": 8,
+          "speedIndexMs": 210.6,
+          "cls": 0
+        }
+      },
+      "fixed": {
+        "label": "fixed",
+        "preset": "desktop",
+        "lighthouseVersion": "13.9.1",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 96,
+          "seo": 100
+        },
+        "metrics": {
+          "fcpMs": 233.8,
+          "lcpMs": 233.8,
+          "tbtMs": 0,
+          "speedIndexMs": 241.4,
+          "cls": 0
+        }
+      }
+    },
+    "mobile": {
+      "baseline": {
+        "label": "baseline",
+        "preset": "mobile",
+        "lighthouseVersion": "13.9.1",
+        "scores": {
+          "performance": 99,
+          "accessibility": 88,
+          "bestPractices": 96,
+          "seo": 100
+        },
+        "metrics": {
+          "fcpMs": 757.2,
+          "lcpMs": 757.2,
+          "tbtMs": 136.2,
+          "speedIndexMs": 757.2,
+          "cls": 0
+        }
+      },
+      "fixed": {
+        "label": "fixed",
+        "preset": "mobile",
+        "lighthouseVersion": "13.9.1",
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "bestPractices": 96,
+          "seo": 100
+        },
+        "metrics": {
+          "fcpMs": 662.3,
+          "lcpMs": 662.3,
+          "tbtMs": 5,
+          "speedIndexMs": 662.3,
+          "cls": 0
+        }
+      }
+    }
+  }
+}
