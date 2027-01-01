@@ -37,7 +37,12 @@
     "a11y:keyboard": "python scripts/verify-a11y-keyboard.py",
     "a11y:motion": "python scripts/verify-a11y-motion.py",
     "a11y:budgets": "node scripts/check-a11y-budgets.mjs",
-    "a11y:day7": "npm run a11y:contrast && npm run a11y:keyboard && npm run a11y:motion && node scripts/generate-day07-summary.mjs && npm run a11y:budgets"
+    "a11y:day7": "npm run a11y:contrast && npm run a11y:keyboard && npm run a11y:motion && node scripts/generate-day07-summary.mjs && npm run a11y:budgets",
+    "verify:day8:lh": "node scripts/run-day08-lighthouse.mjs",
+    "verify:day8:extract": "node scripts/extract-day08-scores.mjs",
+    "verify:day8:gate": "node scripts/check-day08-regression.mjs",
+    "verify:day8:integrity": "node scripts/verify-harness-integrity.mjs",
+    "verify:day8": "npm run verify:day8:lh && npm run verify:day8:extract && npm run verify:day8:integrity && npm run verify:day8:gate && node scripts/generate-day08-summary.mjs"
   },
   "author": "Abdul Sami <abdulsamiuthwal@gmail.com>",
   "license": "MIT"
