@@ -1,0 +1,67 @@
+{
+  "generatedAt": "2027-01-01T09:16:32.424Z",
+  "total": 12,
+  "failed": 0,
+  "checks": [
+    {
+      "label": "Desktop Lighthouse Perf >= 95",
+      "pass": true,
+      "detail": "100 >= 95"
+    },
+    {
+      "label": "Desktop Lighthouse A11y >= 95",
+      "pass": true,
+      "detail": "100 >= 95"
+    },
+    {
+      "label": "Desktop Lighthouse BP >= 95",
+      "pass": true,
+      "detail": "96 >= 95"
+    },
+    {
+      "label": "Desktop Lighthouse SEO >= 90",
+      "pass": true,
+      "detail": "100 >= 90"
+    },
+    {
+      "label": "Mobile Lighthouse Perf >= 95",
+      "pass": true,
+      "detail": "100 >= 95"
+    },
+    {
+      "label": "Mobile Lighthouse A11y >= 95",
+      "pass": true,
+      "detail": "100 >= 95"
+    },
+    {
+      "label": "Mobile Lighthouse BP >= 95",
+      "pass": true,
+      "detail": "96 >= 95"
+    },
+    {
+      "label": "Mobile Lighthouse SEO >= 90",
+      "pass": true,
+      "detail": "100 >= 90"
+    },
+    {
+      "label": "Day 6 Long Tasks == 0",
+      "pass": true,
+      "detail": "0 === 0"
+    },
+    {
+      "label": "Day 7 Contrast Normal >= 4.5:1",
+      "pass": true,
+      "detail": "7.06 >= 4.5"
+    },
+    {
+      "label": "Day 7 Focus Ring >= 2px",
+      "pass": true,
+      "detail": "2 >= 2"
+    },
+    {
+      "label": "Day 7 Sub-24px Targets == 0",
+      "pass": true,
+      "detail": "0 === 0"
+    }
+  ]
+}

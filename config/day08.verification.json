@@ -1,0 +1,19 @@
+{
+  "day": 8,
+  "description": "Day 8 Lighthouse (Desktop + Mobile) and regression gate configuration.",
+  "server": {
+    "host": "127.0.0.1",
+    "port": 4180
+  },
+  "presets": ["desktop", "mobile"],
+  "routes": {
+    "baseline": "/baseline/",
+    "fixed": "/fixed/"
+  },
+  "minFixedScores": {
+    "performance": 95,
+    "accessibility": 95,
+    "bestPractices": 95,
+    "seo": 90
+  }
+}

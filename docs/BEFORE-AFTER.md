@@ -1,6 +1,6 @@
 # Before & After Score Tracker — `nexlevr.app`
 
-> **Status:** Day 1 **Before** baseline captured from live `https://www.nexlevr.app/` using Lighthouse `13.9.1`. **After** column remains pending until fixes are implemented and re-measured.
+> **Status:** Day 1 **Before** baseline captured from live `https://www.nexlevr.app/` using Lighthouse `13.9.1`. Day 8 **Local Harness Verification** (`harness/baseline/` vs `harness/fixed/`) completed using Lighthouse `13.9.1`. Live production **After** scores require upstream deployment of `patches/01..06`.
 
 ## Category Scores (0–100)
 
@@ -32,3 +32,20 @@
 | Mobile | Speed Index | **4.8 s** | TBD | <= 3.4 s |
 | Mobile | Total Payload | **5,395 KiB** | TBD | < 1,600 KiB |
 | Mobile | JS Bootup Time | **1.9 s** | TBD | < 1.0 s |
+
+## Verified Local Harness Before/After (`Day 8`, Lighthouse `13.9.1`)
+
+| Preset | Category / Metric | Baseline Harness | Fixed Harness | Delta |
+| --- | --- | ---: | ---: | ---: |
+| Desktop | Performance | 100 | **100** | +0 |
+| Desktop | Accessibility | 88 | **100** | **+12** |
+| Desktop | Best Practices | 96 | **96** | +0 |
+| Desktop | SEO | 100 | **100** | +0 |
+| Desktop | TBT | 8 ms | **0 ms** | **-8 ms** |
+| Mobile | Performance | 99 | **100** | **+1** |
+| Mobile | Accessibility | 88 | **100** | **+12** |
+| Mobile | Best Practices | 96 | **96** | +0 |
+| Mobile | SEO | 100 | **100** | +0 |
+| Mobile | FCP / LCP | 757.2 ms | **662.3 ms** | **-94.9 ms** |
+| Mobile | TBT | 136.2 ms | **5 ms** | **-131.2 ms** |
+| Mobile | CLS | 0 | **0** | +0 |
