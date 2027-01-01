@@ -88,6 +88,9 @@ const server = http.createServer((req, res) => {
   if (urlPath.startsWith("/fixed/")) {
     headers["content-security-policy-report-only"] =
       "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'";
+    if (ext === ".js") {
+      headers["cache-control"] = "public, max-age=31536000, immutable";
+    }
   }
   const body = fs.readFileSync(filePath);
   const acceptEncoding = req.headers["accept-encoding"] || "";
