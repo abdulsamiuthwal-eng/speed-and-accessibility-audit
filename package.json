@@ -42,7 +42,10 @@
     "verify:day8:extract": "node scripts/extract-day08-scores.mjs",
     "verify:day8:gate": "node scripts/check-day08-regression.mjs",
     "verify:day8:integrity": "node scripts/verify-harness-integrity.mjs",
-    "verify:day8": "npm run verify:day8:lh && npm run verify:day8:extract && npm run verify:day8:integrity && npm run verify:day8:gate && node scripts/generate-day08-summary.mjs"
+    "verify:day8": "npm run verify:day8:lh && npm run verify:day8:extract && npm run verify:day8:integrity && npm run verify:day8:gate && node scripts/generate-day08-summary.mjs",
+    "verify:day9:docs": "node scripts/verify-day09-docs.mjs",
+    "verify:day9:manifest": "node scripts/generate-day09-manifest.mjs",
+    "verify:day9": "npm run verify:day9:docs && npm run verify:day9:manifest"
   },
   "author": "Abdul Sami <abdulsamiuthwal@gmail.com>",
   "license": "MIT"
