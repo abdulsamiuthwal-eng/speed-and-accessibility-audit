@@ -61,3 +61,7 @@ ffmpeg -i hero-film-v3.mp4 -an -vf "scale=1280:-2" -c:v libvpx-vp9 -crf 34 -b:v 
 # Generate matching poster frame so /hero-film-v3-poster.webp never 404s
 ffmpeg -i hero-film-v3.mp4 -ss 00:00:01 -vframes 1 -vf "scale=1280:-2" -c:v libwebp -q:v 80 hero-film-v3-poster.webp
 ```
+
+## Rollout & Verification
+- **Risk:** Low (additive poster + `prefers-reduced-motion` guard).
+- **Verify:** Confirm `/hero-film-v3-poster.webp` returns `200`, video `preload="none"` under reduced motion, and `video.paused === true` in Playwright.
