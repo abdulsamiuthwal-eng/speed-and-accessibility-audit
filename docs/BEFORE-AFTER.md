@@ -49,3 +49,22 @@
 | Mobile | FCP / LCP | 757.2 ms | **662.3 ms** | **-94.9 ms** |
 | Mobile | TBT | 136.2 ms | **5 ms** | **-131.2 ms** |
 | Mobile | CLS | 0 | **0** | +0 |
+
+## Multi-Route & Accessibility Verification Summary (Days 5–8)
+
+| Audit Area | Baseline Finding | Verified Fixed Harness | Evidence Artifact |
+| --- | --- | --- | --- |
+| Preloaded Fonts (`PERF-06`) | `8` full-range WOFF2s (`192.9 KiB`) | **`2`** primary preloads | `reports/day-06/perf-comparison.md` |
+| Missing Image `width`/`height` (`PERF-05`) | `4 / 4` (`128 / 138` live `/proof`) | **`0 / 4`** (`loading="lazy"`) | `reports/day-06/perf-comparison.md` |
+| Render-Blocking CSS (`PERF-04`) | `1` external stylesheet | **`0`** (critical CSS inlined) | `reports/day-06/perf-comparison.md` |
+| HTML Transfer (`gzip`) | `3,265 B` (`none`) | **`1,704 B` (`gzip`)** | `reports/day-06/headers-and-compression.md` |
+| `CSP-Report-Only` (`SEC-01`) | `false` | **`true`** | `reports/day-06/headers-and-compression.md` |
+| Light-Mode Contrast (`A11Y-04`) | `3.67:1` / `4.09:1` (`2.85:1` / `4.2:1` live) | **`6.29:1` / `7.06:1`** | `reports/day-07/contrast-comparison.md` |
+| Skip Link & `<nav>` Labels (`A11Y-05`) | `false` / `1` unlabeled | **`true` / `0` unlabeled** | `reports/day-07/summary.md` |
+| Focus Outline Width (`A11Y-07`) | `1px` (`0.91px` live) | **`2px` (`solid`)** | `reports/day-07/keyboard-sweep.md` |
+| Sub-24px Targets (`A11Y-06`) | `6` (`3` live) | **`0`** | `reports/day-07/motion-and-targets.md` |
+| Reduced-Motion Video (`A11Y-03`) | Autoplay, no toggle | **Paused, `controls` + toggle** | `reports/day-07/motion-and-targets.md` |
+
+## Methodology & Transparency Note
+- **Live Site (`nexlevr.app` → `nexlevr.janeeshp.com`):** Days 1–4 measured production directly; no source repo is linked, so upstream deployment is tracked via `patches/README.md` and `docs/UPSTREAM-PR-GUIDE.md`.
+- **Reproducible Harness (`harness/baseline/` vs `harness/fixed/`):** Days 5–8 reproduced every verified defect locally and proved measurable gains using Playwright + Lighthouse `13.9.1`.
