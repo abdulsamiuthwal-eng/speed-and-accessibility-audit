@@ -92,7 +92,7 @@ npm run audit:day4
 | **Day 6** | Performance fixes (images, caching, critical rendering path, scripts) | Done |
 | **Day 7** | Accessibility fixes (semantics, focus traps, labels, color contrast) | Done |
 | **Day 8** | Re-run Lighthouse & accessibility checks; verify measurable gains | Done |
-| **Day 9** | Final before-and-after write-up & drop-in PR patch guide | Pending |
+| **Day 9** | Final before-and-after write-up & drop-in PR patch guide | Done |
 | **Day 10** | Polish repo, final verification, LinkedIn post & submission email | Pending |
 
 ## Verification
