@@ -40,3 +40,7 @@ export default nextConfig;
 - Confirm `content-encoding: gzip` or `br` and `vary: Accept-Encoding` on HTML/CSS/JS/SVG responses.
 - Confirm hashed static assets return `cache-control: public, max-age=31536000, immutable`.
 - Monitor `Content-Security-Policy-Report-Only` violations for 7 days before enforcing.
+
+## Rollout & Verification
+- **Risk:** Low (`Report-Only` CSP has zero blocking impact).
+- **Verify:** Run `node scripts/check-headers-harness.mjs` against staging to confirm `gzip`/`br`, `Vary: Accept-Encoding`, and `immutable` headers.
