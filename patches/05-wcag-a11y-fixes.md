@@ -56,3 +56,7 @@ main:focus {
 </header>
 <main id="main" tabindex="-1">...</main>
 ```
+
+## Rollout & Verification
+- **Risk:** Low (additive CSS tokens, `aria-label`s, and skip link).
+- **Verify:** Run `npm run a11y:day7` and confirm `10 / 10 PASS` (contrast `>= 4.5:1`, `2px` focus rings, `0` sub-24px targets).
