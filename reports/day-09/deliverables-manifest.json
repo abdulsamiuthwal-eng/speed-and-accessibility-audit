@@ -1,0 +1,87 @@
+{
+  "generatedAt": "2027-01-02T07:12:33.363Z",
+  "totalArtifacts": 16,
+  "totalBytes": 37725,
+  "entries": [
+    {
+      "group": "Documentation",
+      "file": "README.md",
+      "bytes": 5640
+    },
+    {
+      "group": "Documentation",
+      "file": "docs/BEFORE-AFTER.md",
+      "bytes": 4373
+    },
+    {
+      "group": "Documentation",
+      "file": "docs/FINDINGS-BACKLOG.md",
+      "bytes": 5842
+    },
+    {
+      "group": "Documentation",
+      "file": "docs/WCAG-CHECKLIST.md",
+      "bytes": 2742
+    },
+    {
+      "group": "Documentation",
+      "file": "docs/UPSTREAM-PR-GUIDE.md",
+      "bytes": 2078
+    },
+    {
+      "group": "Documentation",
+      "file": "patches/README.md",
+      "bytes": 1783
+    },
+    {
+      "group": "Drop-In Patches",
+      "file": "patches/01-hero-video-reduced-motion.md",
+      "bytes": 2714
+    },
+    {
+      "group": "Drop-In Patches",
+      "file": "patches/02-image-sizing-and-dimensions.md",
+      "bytes": 1351
+    },
+    {
+      "group": "Drop-In Patches",
+      "file": "patches/03-font-subsetting-and-preloads.md",
+      "bytes": 1551
+    },
+    {
+      "group": "Drop-In Patches",
+      "file": "patches/04-js-splitting-and-csp.md",
+      "bytes": 1525
+    },
+    {
+      "group": "Drop-In Patches",
+      "file": "patches/05-wcag-a11y-fixes.md",
+      "bytes": 2092
+    },
+    {
+      "group": "Drop-In Patches",
+      "file": "patches/06-caching-and-compression.md",
+      "bytes": 1604
+    },
+    {
+      "group": "Verified Reports",
+      "file": "reports/day-05/harness-baseline.md",
+      "bytes": 1283
+    },
+    {
+      "group": "Verified Reports",
+      "file": "reports/day-06/perf-comparison.md",
+      "bytes": 1461
+    },
+    {
+      "group": "Verified Reports",
+      "file": "reports/day-07/summary.md",
+      "bytes": 946
+    },
+    {
+      "group": "Verified Reports",
+      "file": "reports/day-08/summary.md",
+      "bytes": 740
+    }
+  ]
+}
