@@ -1,0 +1,26 @@
+{
+  "day": 9,
+  "description": "Day 9 documentation, upstream PR patch guide, and deliverables manifest config.",
+  "requiredDocs": [
+    "README.md",
+    "docs/BEFORE-AFTER.md",
+    "docs/FINDINGS-BACKLOG.md",
+    "docs/WCAG-CHECKLIST.md",
+    "docs/UPSTREAM-PR-GUIDE.md",
+    "patches/README.md"
+  ],
+  "requiredPatches": [
+    "patches/01-hero-video-reduced-motion.md",
+    "patches/02-image-sizing-and-dimensions.md",
+    "patches/03-font-subsetting-and-preloads.md",
+    "patches/04-js-splitting-and-csp.md",
+    "patches/05-wcag-a11y-fixes.md",
+    "patches/06-caching-and-compression.md"
+  ],
+  "requiredReports": [
+    "reports/day-05/harness-baseline.md",
+    "reports/day-06/perf-comparison.md",
+    "reports/day-07/summary.md",
+    "reports/day-08/summary.md"
+  ]
+}

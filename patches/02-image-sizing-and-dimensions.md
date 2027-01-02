@@ -23,3 +23,7 @@
 ```
 3. Serve a `384px`-wide QR variant on `/rules` (`width={352} height={390}`).
 4. Update `next.config.mjs` `images.deviceSizes` / `imageSizes` to include `32, 64, 96, 128, 256, 384`.
+
+## Rollout & Verification
+- **Risk:** Low (explicit `width`/`height` + `loading="lazy"` on below-fold strips).
+- **Verify:** Re-run `npm run audit:d4:images` on staging and confirm `0` missing dimensions and `< 5%` oversized images.

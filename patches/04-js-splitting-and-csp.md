@@ -20,3 +20,7 @@ const ProofCarousel = dynamic(() => import("./ProofCarousel"), { ssr: false });
 ```http
 Content-Security-Policy-Report-Only: default-src 'self'; img-src 'self' data: https:; media-src 'self'; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'
 ```
+
+## Rollout & Verification
+- **Risk:** Medium (bundle split + phased `Content-Security-Policy-Report-Only`).
+- **Verify:** Inspect `next build` bundle analyzer for duplicated `167.8 KiB` chunks and monitor CSP reports for 7 days before enforcing.

@@ -32,3 +32,7 @@ export const instrumentSerif = Instrument_Serif({
   preload: false,
 });
 ```
+
+## Rollout & Verification
+- **Risk:** Low (Latin subsetting + `font-display: swap`).
+- **Verify:** Re-run `npm run audit:d4:fonts` and confirm `<= 3` preloaded WOFF2 files and `0` missing `font-display` rules.
